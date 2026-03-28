@@ -1,0 +1,2324 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://anshika-hackathonn.vercel.app/
+Subject: =?utf-8?Q?RuralShield=20=E2=80=94=20Cybersecurity=20Framework=20for=20Rur?=
+ =?utf-8?Q?al=20Digital=20Banking?=
+Date: Wed, 25 Mar 2026 01:26:25 +0530
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--RrbKa8x2pMBV2S4IzAPx50awzxpzxbb9ro1AMRRsYD----"
+
+
+------MultipartBoundary--RrbKa8x2pMBV2S4IzAPx50awzxpzxbb9ro1AMRRsYD----
+Content-Type: text/html
+Content-ID: <frame-4F2F0D78D66848F01C924BBD8DA5EBE7@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://anshika-hackathonn.vercel.app/
+
+<!DOCTYPE html><html lang=3D"en" id=3D"html-root"><head><meta http-equiv=3D=
+"Content-Type" content=3D"text/html; charset=3DUTF-8"><link rel=3D"styleshe=
+et" type=3D"text/css" href=3D"cid:css-54320754-6682-40fd-808f-79ca1e37cd93@=
+mhtml.blink" />
+ =20
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+  <title>RuralShield =E2=80=94 Cybersecurity Framework for Rural Digital Ba=
+nking</title>
+  <link rel=3D"stylesheet" href=3D"https://anshika-hackathonn.vercel.app/st=
+yle.css">
+  <link href=3D"https://fonts.googleapis.com/css2?family=3DSyne:wght@400;60=
+0;700;800&amp;family=3DDM+Sans:ital,wght@0,300;0,400;0,500;1,300&amp;family=
+=3DNoto+Sans+Devanagari:wght@400;500;600;700;800&amp;display=3Dswap" rel=3D=
+"stylesheet">
+</head>
+<body class=3D"">
+
+<!-- =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D NAVBAR=
+ =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D -->
+<nav class=3D"navbar" id=3D"navbar">
+  <div class=3D"nav-inner">
+    <div class=3D"logo" style=3D"cursor:pointer;">
+      <span class=3D"logo-icon">=F0=9F=9B=A1</span>
+      <span class=3D"logo-text">Rural<strong>Shield</strong></span>
+    </div>
+    <ul class=3D"nav-links">
+      <li><a href=3D"https://anshika-hackathonn.vercel.app/#" class=3D"nav-=
+link" data-key=3D"nav_home">Home</a></li>
+      <li><a href=3D"https://anshika-hackathonn.vercel.app/#" class=3D"nav-=
+link" data-key=3D"nav_features">Features</a></li>
+      <li><a href=3D"https://anshika-hackathonn.vercel.app/#" class=3D"nav-=
+link" data-key=3D"nav_how">How It Works</a></li>
+      <li><a href=3D"https://anshika-hackathonn.vercel.app/#" class=3D"nav-=
+link nav-cta" data-key=3D"nav_login">Login =E2=86=92</a></li>
+      <!-- Language Toggle -->
+      <li>
+        <button class=3D"lang-toggle" id=3D"lang-toggle-btn">
+          <span class=3D"lang-icon">=F0=9F=8C=90</span>
+          <span id=3D"lang-label">=E0=A4=B9=E0=A4=BF=E0=A4=82=E0=A4=A6=E0=
+=A5=80</span>
+        </button>
+      </li>
+    </ul>
+    <div class=3D"nav-right-mobile">
+      <button class=3D"lang-toggle lang-toggle-sm">
+        <span class=3D"lang-icon">=F0=9F=8C=90</span>
+        <span id=3D"lang-label-mobile">=E0=A4=B9=E0=A4=BF=E0=A4=82=E0=A4=A6=
+=E0=A5=80</span>
+      </button>
+      <button class=3D"hamburger" id=3D"hamburger">=E2=98=B0</button>
+    </div>
+  </div>
+</nav>
+
+<!-- =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D LANDIN=
+G PAGE =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D -->
+<div id=3D"landing">
+
+  <!-- HERO -->
+  <section class=3D"hero" id=3D"home">
+    <div class=3D"hero-bg-grid"></div>
+    <div class=3D"hero-glow"></div>
+    <div class=3D"hero-content">
+      <div class=3D"hero-badge" data-key=3D"hero_badge">=F0=9F=94=92 Cybers=
+ecurity Awareness Initiative</div>
+      <h1 class=3D"hero-title" data-key=3D"hero_title">Protecting <span cla=
+ss=3D"highlight">Rural India</span><br>from Digital Fraud</h1>
+      <p class=3D"hero-sub" data-key=3D"hero_sub">A comprehensive cybersecu=
+rity framework designed for rural banking users =E2=80=94 detect fraud, ide=
+ntify phishing, and stay safe online.</p>
+      <div class=3D"hero-buttons">
+        <button class=3D"btn btn-primary" data-key=3D"hero_cta">Get Started=
+ =E2=86=92</button>
+        <a href=3D"https://anshika-hackathonn.vercel.app/#features" class=
+=3D"btn btn-outline" data-key=3D"hero_learn">Learn More</a>
+      </div>
+      <div class=3D"hero-stats">
+        <div class=3D"stat">
+          <span class=3D"stat-num">=E2=82=B91.2T</span>
+          <span class=3D"stat-label" data-key=3D"stat1">Lost to cyber fraud=
+ annually</span>
+        </div>
+        <div class=3D"stat-divider"></div>
+        <div class=3D"stat">
+          <span class=3D"stat-num">68%</span>
+          <span class=3D"stat-label" data-key=3D"stat2">Victims in rural ar=
+eas</span>
+        </div>
+        <div class=3D"stat-divider"></div>
+        <div class=3D"stat">
+          <span class=3D"stat-num">3x</span>
+          <span class=3D"stat-label" data-key=3D"stat3">Rise in UPI fraud s=
+ince 2021</span>
+        </div>
+      </div>
+    </div>
+    <div class=3D"hero-visual">
+      <div class=3D"shield-ring ring-1"></div>
+      <div class=3D"shield-ring ring-2"></div>
+      <div class=3D"shield-ring ring-3"></div>
+      <div class=3D"shield-core">=F0=9F=9B=A1</div>
+      <div class=3D"orbit-dot dot-1">=E2=9A=A0=EF=B8=8F</div>
+      <div class=3D"orbit-dot dot-2">=F0=9F=94=90</div>
+      <div class=3D"orbit-dot dot-3">=E2=9C=85</div>
+    </div>
+  </section>
+
+  <!-- PROBLEM STATEMENT -->
+  <section class=3D"section problem-section" id=3D"problem">
+    <div class=3D"section-inner">
+      <div class=3D"section-label" data-key=3D"prob_label">The Problem</div=
+>
+      <h2 class=3D"section-title" data-key=3D"prob_title">Why Rural Banking=
+ Users Are at Risk</h2>
+      <div class=3D"problem-grid">
+        <div class=3D"problem-card">
+          <div class=3D"prob-icon">=F0=9F=93=B1</div>
+          <h3 data-key=3D"prob1_h" class=3D"">Rapid Digital Adoption</h3>
+          <p data-key=3D"prob1_p" class=3D"">Rural users are rapidly adopti=
+ng UPI and mobile banking without adequate cybersecurity education.</p>
+        </div>
+        <div class=3D"problem-card">
+          <div class=3D"prob-icon">=F0=9F=8E=A3</div>
+          <h3 data-key=3D"prob2_h" class=3D"">Phishing Attacks</h3>
+          <p data-key=3D"prob2_p" class=3D"">Fraudsters send fake SMS and W=
+hatsApp links disguised as bank notifications to steal credentials.</p>
+        </div>
+        <div class=3D"problem-card">
+          <div class=3D"prob-icon">=F0=9F=93=9E</div>
+          <h3 data-key=3D"prob3_h" class=3D"">OTP Fraud</h3>
+          <p data-key=3D"prob3_p" class=3D"">Scammers pose as bank official=
+s and trick users into sharing One-Time Passwords over phone calls.</p>
+        </div>
+        <div class=3D"problem-card">
+          <div class=3D"prob-icon">=F0=9F=8F=86</div>
+          <h3 data-key=3D"prob4_h" class=3D"">Lottery &amp; Prize Scams</h3=
+>
+          <p data-key=3D"prob4_p" class=3D"">Fake lottery and reward scheme=
+s lure rural users into transferring money to fraudulent UPI IDs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class=3D"section features-section" id=3D"features">
+    <div class=3D"section-inner">
+      <div class=3D"section-label" data-key=3D"feat_label">What We Offer</d=
+iv>
+      <h2 class=3D"section-title" data-key=3D"feat_title">Powerful Security=
+ Features</h2>
+      <div class=3D"features-grid">
+        <div class=3D"feature-card fc-blue">
+          <div class=3D"fc-icon">=F0=9F=94=8D</div>
+          <h3 data-key=3D"feat1_h" class=3D"">Fraud Detection</h3>
+          <p data-key=3D"feat1_p" class=3D"">Simulate UPI transactions and =
+detect potentially fraudulent activities before you send money.</p>
+          <div class=3D"fc-tag" data-key=3D"feat1_tag">AI-Powered Rules</di=
+v>
+        </div>
+        <div class=3D"feature-card fc-red">
+          <div class=3D"fc-icon">=F0=9F=95=B5=EF=B8=8F</div>
+          <h3 data-key=3D"feat2_h" class=3D"">Phishing Link Checker</h3>
+          <p data-key=3D"feat2_p" class=3D"">Paste any suspicious URL and i=
+nstantly know whether it's a phishing attempt or safe to visit.</p>
+          <div class=3D"fc-tag" data-key=3D"feat2_tag">Real-time Analysis</=
+div>
+        </div>
+        <div class=3D"feature-card fc-green">
+          <div class=3D"fc-icon">=F0=9F=93=9A</div>
+          <h3 data-key=3D"feat3_h" class=3D"">Awareness Tips</h3>
+          <p data-key=3D"feat3_p" class=3D"">Simple, easy-to-understand cyb=
+ersecurity tips tailored for rural digital banking users.</p>
+          <div class=3D"fc-tag" data-key=3D"feat3_tag">Multilingual Ready</=
+div>
+        </div>
+        <div class=3D"feature-card fc-orange">
+          <div class=3D"fc-icon">=F0=9F=94=94</div>
+          <h3 data-key=3D"feat4_h" class=3D"">Security Alerts</h3>
+          <p data-key=3D"feat4_p" class=3D"">View simulated real-time alert=
+s for suspicious activities, blocked logins, and verified transactions.</p>
+          <div class=3D"fc-tag" data-key=3D"feat4_tag">Live Feed</div>
+        </div>
+        <div class=3D"feature-card fc-purple">
+          <div class=3D"fc-icon">=F0=9F=93=B2</div>
+          <h3 data-key=3D"feat5_h" class=3D"">OTP Simulation</h3>
+          <p data-key=3D"feat5_p" class=3D"">Experience how OTP-based authe=
+ntication works and learn what to never share with strangers.</p>
+          <div class=3D"fc-tag" data-key=3D"feat5_tag">Secure Login</div>
+        </div>
+        <div class=3D"feature-card fc-teal">
+          <div class=3D"fc-icon">=F0=9F=9B=A1</div>
+          <h3 data-key=3D"feat6_h" class=3D"">Security Dashboard</h3>
+          <p data-key=3D"feat6_p" class=3D"">A unified dashboard showing yo=
+ur security status, risk score, and recent activity at a glance.</p>
+          <div class=3D"fc-tag" data-key=3D"feat6_tag">Centralized View</di=
+v>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class=3D"section howit-section" id=3D"how-it-works">
+    <div class=3D"section-inner">
+      <div class=3D"section-label" data-key=3D"how_label">Process</div>
+      <h2 class=3D"section-title" data-key=3D"how_title">How RuralShield Wo=
+rks</h2>
+      <div class=3D"steps-timeline">
+        <div class=3D"step">
+          <div class=3D"step-num">01</div>
+          <div class=3D"step-content">
+            <h3 data-key=3D"step1_h" class=3D"">Login Securely</h3>
+            <p data-key=3D"step1_p" class=3D"">Enter your mobile number and=
+ verify with a simulated OTP. No passwords to remember.</p>
+          </div>
+        </div>
+        <div class=3D"step-line"></div>
+        <div class=3D"step">
+          <div class=3D"step-num">02</div>
+          <div class=3D"step-content">
+            <h3 data-key=3D"step2_h" class=3D"">Simulate Transactions</h3>
+            <p data-key=3D"step2_p" class=3D"">Enter receiver details and a=
+mount. Our engine instantly checks for fraud patterns.</p>
+          </div>
+        </div>
+        <div class=3D"step-line"></div>
+        <div class=3D"step">
+          <div class=3D"step-num">03</div>
+          <div class=3D"step-content">
+            <h3 data-key=3D"step3_h" class=3D"">Check Suspicious Links</h3>
+            <p data-key=3D"step3_p" class=3D"">Paste any URL you received v=
+ia SMS or WhatsApp to verify if it's phishing or safe.</p>
+          </div>
+        </div>
+        <div class=3D"step-line"></div>
+        <div class=3D"step">
+          <div class=3D"step-num">04</div>
+          <div class=3D"step-content">
+            <h3 data-key=3D"step4_h" class=3D"">Learn &amp; Stay Safe</h3>
+            <p data-key=3D"step4_p" class=3D"">Browse awareness tips and se=
+curity alerts to build your cybersecurity knowledge.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class=3D"footer">
+    <div class=3D"footer-inner">
+      <div class=3D"footer-logo">=F0=9F=9B=A1 RuralShield</div>
+      <p data-key=3D"footer_tagline" class=3D"">Protecting rural India's di=
+gital future =E2=80=94 one transaction at a time.</p>
+      <div class=3D"footer-note" data-key=3D"footer_note">=E2=9A=A0 Prototy=
+pe for educational purposes only. Not a real banking product.</div>
+    </div>
+  </footer>
+
+</div><!-- end #landing -->
+
+<!-- =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D LOGIN =
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D -->
+<div id=3D"login" class=3D"page-section hidden">
+  <div class=3D"auth-bg"><div class=3D"auth-grid"></div></div>
+  <div class=3D"auth-container">
+    <div class=3D"auth-card">
+      <div class=3D"auth-header">
+        <button class=3D"back-btn" data-key=3D"back_btn">=E2=86=90 Back</bu=
+tton>
+        <div class=3D"auth-logo">=F0=9F=9B=A1</div>
+        <h2 data-key=3D"login_title" class=3D"">RuralShield Login</h2>
+        <p data-key=3D"login_sub" class=3D"">Secure OTP-based authenticatio=
+n</p>
+      </div>
+      <!-- Step 1: Mobile -->
+      <div id=3D"step-mobile">
+        <div class=3D"form-group">
+          <label data-key=3D"mobile_label" class=3D"">Mobile Number</label>
+          <div class=3D"input-row">
+            <span class=3D"input-prefix">+91</span>
+            <input type=3D"tel" id=3D"mobile-input" data-key-placeholder=3D=
+"mobile_placeholder" placeholder=3D"Enter 10-digit mobile number" maxlength=
+=3D"10">
+          </div>
+          <span class=3D"error-msg" id=3D"mobile-error"></span>
+        </div>
+        <button class=3D"btn btn-primary full-width" data-key=3D"send_otp_b=
+tn">Send OTP =E2=86=92</button>
+        <div class=3D"demo-hint" id=3D"otp-demo-box" style=3D"display:none;=
+">
+          <span data-key=3D"demo_otp_label" class=3D"">=F0=9F=93=B1 Demo OT=
+P:</span> <strong id=3D"demo-otp-display"></strong>
+        </div>
+      </div>
+      <!-- Step 2: OTP -->
+      <div id=3D"step-otp" style=3D"display:none;">
+        <div class=3D"otp-sent-info">
+          <span data-key=3D"otp_sent" class=3D"">=E2=9C=85 OTP sent to +91<=
+/span> <span id=3D"otp-mobile-display"></span>
+        </div>
+        <div class=3D"form-group">
+          <label data-key=3D"otp_label" class=3D"">Enter OTP</label>
+          <div class=3D"otp-inputs">
+            <input type=3D"tel" class=3D"otp-digit" maxlength=3D"1" id=3D"o=
+tp0">
+            <input type=3D"tel" class=3D"otp-digit" maxlength=3D"1" id=3D"o=
+tp1">
+            <input type=3D"tel" class=3D"otp-digit" maxlength=3D"1" id=3D"o=
+tp2">
+            <input type=3D"tel" class=3D"otp-digit" maxlength=3D"1" id=3D"o=
+tp3">
+          </div>
+          <span class=3D"error-msg" id=3D"otp-error"></span>
+        </div>
+        <button class=3D"btn btn-primary full-width" data-key=3D"verify_btn=
+">Verify &amp; Login =E2=86=92</button>
+        <button class=3D"btn btn-ghost full-width" data-key=3D"resend_btn">=
+Resend OTP</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D DASHBO=
+ARD =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D -->
+<div id=3D"dashboard" class=3D"page-section hidden">
+  <nav class=3D"dash-nav">
+    <div class=3D"dash-nav-inner">
+      <div class=3D"logo">
+        <span class=3D"logo-icon">=F0=9F=9B=A1</span>
+        <span class=3D"logo-text">Rural<strong>Shield</strong></span>
+      </div>
+      <div class=3D"dash-user">
+        <span class=3D"user-badge" data-key=3D"secured_badge">=F0=9F=9F=A2 =
+Secured</span>
+        <span class=3D"user-mobile" id=3D"dash-mobile-display"></span>
+        <!-- Language toggle in dashboard -->
+        <button class=3D"lang-toggle">
+          <span class=3D"lang-icon">=F0=9F=8C=90</span>
+          <span id=3D"lang-label-dash">=E0=A4=B9=E0=A4=BF=E0=A4=82=E0=A4=A6=
+=E0=A5=80</span>
+        </button>
+        <button class=3D"btn-danger" data-key=3D"logout_btn">=E2=8F=BB Logo=
+ut</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class=3D"dash-container">
+    <!-- Welcome Bar -->
+    <div class=3D"welcome-bar">
+      <div>
+        <h2 class=3D"welcome-title" data-key=3D"dash_title">Security Dashbo=
+ard</h2>
+        <p class=3D"welcome-sub" data-key=3D"dash_sub">Stay protected. Moni=
+tor your digital safety in real-time.</p>
+      </div>
+      <div style=3D"display:flex;align-items:center;gap:1.5rem;">
+        <div class=3D"risk-meter">
+          <div class=3D"risk-label" data-key=3D"risk_label">Risk Level</div=
+>
+          <div class=3D"risk-value low" data-key=3D"risk_val">LOW</div>
+        </div>
+        <button class=3D"btn-danger" data-key=3D"logout_btn2">=E2=8F=BB Log=
+out</button>
+      </div>
+    </div>
+
+    <!-- Quick Cards -->
+    <div class=3D"quick-cards">
+      <div class=3D"quick-card qc-blue">
+        <div class=3D"qc-icon">=F0=9F=94=8D</div>
+        <div class=3D"qc-info">
+          <div class=3D"qc-title" data-key=3D"qc_fraud_title">Fraud Detecto=
+r</div>
+          <div class=3D"qc-sub" data-key=3D"qc_fraud_sub">Simulate a transa=
+ction</div>
+        </div>
+        <div class=3D"qc-arrow">=E2=86=92</div>
+      </div>
+      <div class=3D"quick-card qc-red">
+        <div class=3D"qc-icon">=F0=9F=95=B5=EF=B8=8F</div>
+        <div class=3D"qc-info">
+          <div class=3D"qc-title" data-key=3D"qc_phish_title">Phishing Chec=
+ker</div>
+          <div class=3D"qc-sub" data-key=3D"qc_phish_sub">Check suspicious =
+links</div>
+        </div>
+        <div class=3D"qc-arrow">=E2=86=92</div>
+      </div>
+      <div class=3D"quick-card qc-green">
+        <div class=3D"qc-icon">=F0=9F=93=9A</div>
+        <div class=3D"qc-info">
+          <div class=3D"qc-title" data-key=3D"qc_tips_title">Awareness Tips=
+</div>
+          <div class=3D"qc-sub" data-key=3D"qc_tips_sub">Learn to stay safe=
+</div>
+        </div>
+        <div class=3D"qc-arrow">=E2=86=92</div>
+      </div>
+      <div class=3D"quick-card qc-orange">
+        <div class=3D"qc-icon">=F0=9F=94=94</div>
+        <div class=3D"qc-info">
+          <div class=3D"qc-title" data-key=3D"qc_alert_title">Security Aler=
+ts</div>
+          <div class=3D"qc-sub" data-key=3D"qc_alert_sub">View recent activ=
+ity</div>
+        </div>
+        <div class=3D"qc-arrow">=E2=86=92</div>
+      </div>
+      <div class=3D"quick-card qc-teal">
+        <div class=3D"qc-icon">=F0=9F=8F=A6</div>
+        <div class=3D"qc-info">
+          <div class=3D"qc-title" data-key=3D"qc_hist_title">Account Activi=
+ty</div>
+          <div class=3D"qc-sub" data-key=3D"qc_hist_sub">Check transaction =
+history</div>
+        </div>
+        <div class=3D"qc-arrow">=E2=86=92</div>
+      </div>
+    </div>
+
+    <!-- Tool Panels -->
+    <div class=3D"tool-panels">
+
+      <!-- FRAUD DETECTION -->
+      <div class=3D"tool-panel" id=3D"tool-fraud">
+        <div class=3D"panel-header">
+          <h3 data-key=3D"fraud_panel_h" class=3D"">=F0=9F=94=8D Fraud Dete=
+ction Simulator</h3>
+          <p data-key=3D"fraud_panel_sub" class=3D"">Enter transaction deta=
+ils to check for potential fraud</p>
+        </div>
+        <div class=3D"panel-body">
+          <div class=3D"form-group">
+            <label data-key=3D"recv_name_label" class=3D"">Receiver Name</l=
+abel>
+            <input type=3D"text" id=3D"recv-name" data-key-placeholder=3D"r=
+ecv_name_ph" placeholder=3D"e.g. Ramesh Kumar">
+            <span class=3D"error-msg" id=3D"recv-name-error"></span>
+          </div>
+          <div class=3D"form-group">
+            <label data-key=3D"recv_upi_label" class=3D"">Receiver UPI ID</=
+label>
+            <input type=3D"text" id=3D"recv-upi" data-key-placeholder=3D"re=
+cv_upi_ph" placeholder=3D"e.g. ramesh@upi">
+            <span class=3D"error-msg" id=3D"recv-upi-error"></span>
+          </div>
+          <div class=3D"form-group">
+            <label data-key=3D"amount_label" class=3D"">Amount (=E2=82=B9)<=
+/label>
+            <input type=3D"text" id=3D"trans-amount" data-key-placeholder=
+=3D"amount_ph" placeholder=3D"e.g. 500">
+            <span class=3D"error-msg" id=3D"trans-amount-error"></span>
+          </div>
+          <button class=3D"btn btn-primary" data-key=3D"check_txn_btn">Chec=
+k Transaction =E2=86=92</button>
+          <div class=3D"result-box" id=3D"fraud-result" style=3D"display:no=
+ne;"></div>
+        </div>
+      </div>
+
+      <!-- PHISHING -->
+      <div class=3D"tool-panel hidden" id=3D"tool-phishing">
+        <div class=3D"panel-header">
+          <h3 data-key=3D"phish_panel_h" class=3D"">=F0=9F=95=B5=EF=B8=8F P=
+hishing Link Checker</h3>
+          <p data-key=3D"phish_panel_sub" class=3D"">Paste a URL to check i=
+f it's safe or a phishing attempt</p>
+        </div>
+        <div class=3D"panel-body">
+          <div class=3D"form-group">
+            <label data-key=3D"url_label" class=3D"">Suspicious URL</label>
+            <input type=3D"text" id=3D"phishing-url" data-key-placeholder=
+=3D"url_ph" placeholder=3D"https://example.com">
+            <span class=3D"error-msg" id=3D"phishing-url-error"></span>
+          </div>
+          <button class=3D"btn btn-primary" data-key=3D"analyze_btn">Analyz=
+e Link =E2=86=92</button>
+          <div class=3D"result-box" id=3D"phishing-result" style=3D"display=
+:none;"></div>
+        </div>
+      </div>
+
+      <!-- TIPS -->
+      <div class=3D"tool-panel hidden" id=3D"tool-tips">
+        <div class=3D"panel-header">
+          <h3 data-key=3D"tips_panel_h" class=3D"">=F0=9F=93=9A Rural Cyber=
+security Awareness</h3>
+          <p data-key=3D"tips_panel_sub" class=3D"">Simple tips to keep you=
+r digital money safe</p>
+        </div>
+        <div class=3D"panel-body">
+          <div class=3D"tips-grid">
+            <div class=3D"tip-card">
+              <div class=3D"tip-icon">=F0=9F=9A=AB</div>
+              <h4 data-key=3D"tip1_h" class=3D"">Never Share Your OTP</h4>
+              <p data-key=3D"tip1_p" class=3D"">Your OTP is private. Never =
+share it with anyone =E2=80=94 not even someone claiming to be from your ba=
+nk.</p>
+            </div>
+            <div class=3D"tip-card">
+              <div class=3D"tip-icon">=F0=9F=93=9E</div>
+              <h4 data-key=3D"tip2_h" class=3D"">Banks Never Call for OTP</=
+h4>
+              <p data-key=3D"tip2_p" class=3D"">Legitimate banks never ask =
+for OTP, PIN, or password over a phone call. Hang up immediately.</p>
+            </div>
+            <div class=3D"tip-card">
+              <div class=3D"tip-icon">=F0=9F=94=97</div>
+              <h4 data-key=3D"tip3_h" class=3D"">Don't Click Unknown Links<=
+/h4>
+              <p data-key=3D"tip3_p" class=3D"">Avoid clicking links receiv=
+ed via SMS, WhatsApp, or email from unknown numbers or senders.</p>
+            </div>
+            <div class=3D"tip-card">
+              <div class=3D"tip-icon">=E2=9C=85</div>
+              <h4 data-key=3D"tip4_h" class=3D"">Verify UPI Before Paying</=
+h4>
+              <p data-key=3D"tip4_p" class=3D"">Always double-check the rec=
+eiver's UPI ID and name before confirming any payment.</p>
+            </div>
+            <div class=3D"tip-card">
+              <div class=3D"tip-icon">=F0=9F=94=91</div>
+              <h4 data-key=3D"tip5_h" class=3D"">Use Strong Passwords</h4>
+              <p data-key=3D"tip5_p" class=3D"">Use a mix of letters, numbe=
+rs, and symbols. Never use your name, birthday, or "1234" as password.</p>
+            </div>
+            <div class=3D"tip-card">
+              <div class=3D"tip-icon">=F0=9F=8F=86</div>
+              <h4 data-key=3D"tip6_h" class=3D"">Beware of Lottery Scams</h=
+4>
+              <p data-key=3D"tip6_p" class=3D"">If you haven't bought a lot=
+tery ticket, you cannot have won one. "Free prize" messages are scams.</p>
+            </div>
+            <div class=3D"tip-card">
+              <div class=3D"tip-icon">=F0=9F=93=B2</div>
+              <h4 data-key=3D"tip7_h" class=3D"">Lock Your Phone</h4>
+              <p data-key=3D"tip7_p" class=3D"">Always keep your phone scre=
+en locked with a PIN or fingerprint to prevent unauthorized access.</p>
+            </div>
+            <div class=3D"tip-card">
+              <div class=3D"tip-icon">=F0=9F=8F=A6</div>
+              <h4 data-key=3D"tip8_h" class=3D"">Use Official Banking Apps<=
+/h4>
+              <p data-key=3D"tip8_p" class=3D"">Only download your bank's a=
+pp from Google Play Store or Apple App Store =E2=80=94 never from websites.=
+</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ALERTS -->
+      <div class=3D"tool-panel hidden" id=3D"tool-alerts">
+        <div class=3D"panel-header">
+          <h3 data-key=3D"alerts_panel_h" class=3D"">=F0=9F=94=94 Security =
+Alerts</h3>
+          <p data-key=3D"alerts_panel_sub" class=3D"">Recent security activ=
+ity from your account</p>
+        </div>
+        <div class=3D"panel-body">
+          <div class=3D"alerts-list" id=3D"alerts-list"></div>
+          <button class=3D"btn btn-outline" style=3D"margin-top:1rem;" data=
+-key=3D"refresh_btn">=E2=86=BB Refresh Alerts</button>
+        </div>
+      </div>
+
+      <!-- ACCOUNT TRANSACTION HISTORY -->
+      <div class=3D"tool-panel hidden" id=3D"tool-history">
+        <div class=3D"panel-header">
+          <h3 data-key=3D"hist_panel_h" class=3D"">=F0=9F=8F=A6 Check Accou=
+nt Activity</h3>
+          <p data-key=3D"hist_panel_sub" class=3D"">Simulate your bank tran=
+saction history and detect suspicious transactions</p>
+        </div>
+        <div class=3D"panel-body">
+          <div class=3D"acc-form-row">
+            <div class=3D"form-group" style=3D"flex:1;margin-bottom:0;">
+              <label data-key=3D"acc_label" class=3D"">Account Number</labe=
+l>
+              <input type=3D"tel" id=3D"acc-number" data-key-placeholder=3D=
+"acc_ph" placeholder=3D"Enter 10-16 digit account number" maxlength=3D"16">
+              <span class=3D"error-msg" id=3D"acc-number-error"></span>
+            </div>
+            <button class=3D"btn btn-primary acc-submit-btn" data-key=3D"vi=
+ew_txn_btn">View Transactions =E2=86=92</button>
+          </div>
+          <div id=3D"txn-result-area" style=3D"display:none;">
+            <div class=3D"txn-header-bar">
+              <div class=3D"txn-acc-info">
+                <span class=3D"txn-acc-label" data-key=3D"acc_display_label=
+">Account</span>
+                <span class=3D"txn-acc-num" id=3D"txn-acc-display"></span>
+              </div>
+              <div class=3D"txn-summary" id=3D"txn-summary"></div>
+            </div>
+            <div class=3D"txn-table-wrapper">
+              <table class=3D"txn-table" id=3D"txn-table">
+                <thead>
+                  <tr>
+                    <th data-key=3D"th_date" class=3D"">Date</th>
+                    <th data-key=3D"th_type" class=3D"">Type</th>
+                    <th data-key=3D"th_amount" class=3D"">Amount</th>
+                    <th data-key=3D"th_party" class=3D"">Receiver / Sender<=
+/th>
+                    <th data-key=3D"th_status" class=3D"">Status</th>
+                  </tr>
+                </thead>
+                <tbody id=3D"txn-tbody"></tbody>
+              </table>
+            </div>
+            <div class=3D"txn-legend">
+              <span class=3D"legend-item"><span class=3D"badge badge-safe" =
+data-key=3D"legend_safe">=E2=9C=94 Verified</span> <span data-key=3D"legend=
+_safe_text" class=3D"">Safe transaction</span></span>
+              <span class=3D"legend-item"><span class=3D"badge badge-susp" =
+data-key=3D"legend_susp">=E2=9A=A0 Suspicious</span> <span data-key=3D"lege=
+nd_susp_text" class=3D"">High risk =E2=80=94 review immediately</span></spa=
+n>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end tool-panels -->
+  </div><!-- end dash-container -->
+</div><!-- end dashboard -->
+
+<!-- Loading Overlay -->
+<div class=3D"loading-overlay hidden" id=3D"loading-overlay">
+  <div class=3D"loader-card">
+    <div class=3D"spinner"></div>
+    <p id=3D"loader-text">Analyzing...</p>
+  </div>
+</div>
+
+
+
+
+
+
+ =20
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+  <title>RuralShield =E2=80=94 Cybersecurity Framework for Rural Digital Ba=
+nking</title>
+  <link rel=3D"stylesheet" href=3D"https://anshika-hackathonn.vercel.app/st=
+yle.css">
+  <link href=3D"https://fonts.googleapis.com/css2?family=3DSyne:wght@400;60=
+0;700;800&amp;family=3DDM+Sans:ital,wght@0,300;0,400;0,500;1,300&amp;family=
+=3DNoto+Sans+Devanagari:wght@400;500;600;700;800&amp;display=3Dswap" rel=3D=
+"stylesheet">
+
+
+
+<!-- =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D NAVBAR=
+ =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D -->
+<nav class=3D"navbar" id=3D"navbar">
+  <div class=3D"nav-inner">
+    <div class=3D"logo" style=3D"cursor:pointer;">
+      <span class=3D"logo-icon">=F0=9F=9B=A1</span>
+      <span class=3D"logo-text">Rural<strong>Shield</strong></span>
+    </div>
+    <ul class=3D"nav-links">
+      <li><a href=3D"https://anshika-hackathonn.vercel.app/#" class=3D"nav-=
+link" data-key=3D"nav_home">Home</a></li>
+      <li><a href=3D"https://anshika-hackathonn.vercel.app/#" class=3D"nav-=
+link" data-key=3D"nav_features">Features</a></li>
+      <li><a href=3D"https://anshika-hackathonn.vercel.app/#" class=3D"nav-=
+link" data-key=3D"nav_how">How It Works</a></li>
+      <li><a href=3D"https://anshika-hackathonn.vercel.app/#" class=3D"nav-=
+link nav-cta" data-key=3D"nav_login">Login =E2=86=92</a></li>
+      <!-- Language Toggle -->
+      <li>
+        <button class=3D"lang-toggle" id=3D"lang-toggle-btn">
+          <span class=3D"lang-icon">=F0=9F=8C=90</span>
+          <span id=3D"lang-label">=E0=A4=B9=E0=A4=BF=E0=A4=82=E0=A4=A6=E0=
+=A5=80</span>
+        </button>
+      </li>
+    </ul>
+    <div class=3D"nav-right-mobile">
+      <button class=3D"lang-toggle lang-toggle-sm">
+        <span class=3D"lang-icon">=F0=9F=8C=90</span>
+        <span id=3D"lang-label-mobile">=E0=A4=B9=E0=A4=BF=E0=A4=82=E0=A4=A6=
+=E0=A5=80</span>
+      </button>
+      <button class=3D"hamburger" id=3D"hamburger">=E2=98=B0</button>
+    </div>
+  </div>
+</nav>
+
+<!-- =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D LANDIN=
+G PAGE =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D -->
+<div id=3D"landing">
+
+  <!-- HERO -->
+  <section class=3D"hero" id=3D"home">
+    <div class=3D"hero-bg-grid"></div>
+    <div class=3D"hero-glow"></div>
+    <div class=3D"hero-content">
+      <div class=3D"hero-badge" data-key=3D"hero_badge">=F0=9F=94=92 Cybers=
+ecurity Awareness Initiative</div>
+      <h1 class=3D"hero-title" data-key=3D"hero_title">Protecting <span cla=
+ss=3D"highlight">Rural India</span><br>from Digital Fraud</h1>
+      <p class=3D"hero-sub" data-key=3D"hero_sub">A comprehensive cybersecu=
+rity framework designed for rural banking users =E2=80=94 detect fraud, ide=
+ntify phishing, and stay safe online.</p>
+      <div class=3D"hero-buttons">
+        <button class=3D"btn btn-primary" data-key=3D"hero_cta">Get Started=
+ =E2=86=92</button>
+        <a href=3D"https://anshika-hackathonn.vercel.app/#features" class=
+=3D"btn btn-outline" data-key=3D"hero_learn">Learn More</a>
+      </div>
+      <div class=3D"hero-stats">
+        <div class=3D"stat">
+          <span class=3D"stat-num">=E2=82=B91.2T</span>
+          <span class=3D"stat-label" data-key=3D"stat1">Lost to cyber fraud=
+ annually</span>
+        </div>
+        <div class=3D"stat-divider"></div>
+        <div class=3D"stat">
+          <span class=3D"stat-num">68%</span>
+          <span class=3D"stat-label" data-key=3D"stat2">Victims in rural ar=
+eas</span>
+        </div>
+        <div class=3D"stat-divider"></div>
+        <div class=3D"stat">
+          <span class=3D"stat-num">3x</span>
+          <span class=3D"stat-label" data-key=3D"stat3">Rise in UPI fraud s=
+ince 2021</span>
+        </div>
+      </div>
+    </div>
+    <div class=3D"hero-visual">
+      <div class=3D"shield-ring ring-1"></div>
+      <div class=3D"shield-ring ring-2"></div>
+      <div class=3D"shield-ring ring-3"></div>
+      <div class=3D"shield-core">=F0=9F=9B=A1</div>
+      <div class=3D"orbit-dot dot-1">=E2=9A=A0=EF=B8=8F</div>
+      <div class=3D"orbit-dot dot-2">=F0=9F=94=90</div>
+      <div class=3D"orbit-dot dot-3">=E2=9C=85</div>
+    </div>
+  </section>
+
+  <!-- PROBLEM STATEMENT -->
+  <section class=3D"section problem-section" id=3D"problem">
+    <div class=3D"section-inner">
+      <div class=3D"section-label" data-key=3D"prob_label">The Problem</div=
+>
+      <h2 class=3D"section-title" data-key=3D"prob_title">Why Rural Banking=
+ Users Are at Risk</h2>
+      <div class=3D"problem-grid">
+        <div class=3D"problem-card">
+          <div class=3D"prob-icon">=F0=9F=93=B1</div>
+          <h3 data-key=3D"prob1_h" class=3D"">Rapid Digital Adoption</h3>
+          <p data-key=3D"prob1_p" class=3D"">Rural users are rapidly adopti=
+ng UPI and mobile banking without adequate cybersecurity education.</p>
+        </div>
+        <div class=3D"problem-card">
+          <div class=3D"prob-icon">=F0=9F=8E=A3</div>
+          <h3 data-key=3D"prob2_h" class=3D"">Phishing Attacks</h3>
+          <p data-key=3D"prob2_p" class=3D"">Fraudsters send fake SMS and W=
+hatsApp links disguised as bank notifications to steal credentials.</p>
+        </div>
+        <div class=3D"problem-card">
+          <div class=3D"prob-icon">=F0=9F=93=9E</div>
+          <h3 data-key=3D"prob3_h" class=3D"">OTP Fraud</h3>
+          <p data-key=3D"prob3_p" class=3D"">Scammers pose as bank official=
+s and trick users into sharing One-Time Passwords over phone calls.</p>
+        </div>
+        <div class=3D"problem-card">
+          <div class=3D"prob-icon">=F0=9F=8F=86</div>
+          <h3 data-key=3D"prob4_h" class=3D"">Lottery &amp; Prize Scams</h3=
+>
+          <p data-key=3D"prob4_p" class=3D"">Fake lottery and reward scheme=
+s lure rural users into transferring money to fraudulent UPI IDs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class=3D"section features-section" id=3D"features">
+    <div class=3D"section-inner">
+      <div class=3D"section-label" data-key=3D"feat_label">What We Offer</d=
+iv>
+      <h2 class=3D"section-title" data-key=3D"feat_title">Powerful Security=
+ Features</h2>
+      <div class=3D"features-grid">
+        <div class=3D"feature-card fc-blue">
+          <div class=3D"fc-icon">=F0=9F=94=8D</div>
+          <h3 data-key=3D"feat1_h" class=3D"">Fraud Detection</h3>
+          <p data-key=3D"feat1_p" class=3D"">Simulate UPI transactions and =
+detect potentially fraudulent activities before you send money.</p>
+          <div class=3D"fc-tag" data-key=3D"feat1_tag">AI-Powered Rules</di=
+v>
+        </div>
+        <div class=3D"feature-card fc-red">
+          <div class=3D"fc-icon">=F0=9F=95=B5=EF=B8=8F</div>
+          <h3 data-key=3D"feat2_h" class=3D"">Phishing Link Checker</h3>
+          <p data-key=3D"feat2_p" class=3D"">Paste any suspicious URL and i=
+nstantly know whether it's a phishing attempt or safe to visit.</p>
+          <div class=3D"fc-tag" data-key=3D"feat2_tag">Real-time Analysis</=
+div>
+        </div>
+        <div class=3D"feature-card fc-green">
+          <div class=3D"fc-icon">=F0=9F=93=9A</div>
+          <h3 data-key=3D"feat3_h" class=3D"">Awareness Tips</h3>
+          <p data-key=3D"feat3_p" class=3D"">Simple, easy-to-understand cyb=
+ersecurity tips tailored for rural digital banking users.</p>
+          <div class=3D"fc-tag" data-key=3D"feat3_tag">Multilingual Ready</=
+div>
+        </div>
+        <div class=3D"feature-card fc-orange">
+          <div class=3D"fc-icon">=F0=9F=94=94</div>
+          <h3 data-key=3D"feat4_h" class=3D"">Security Alerts</h3>
+          <p data-key=3D"feat4_p" class=3D"">View simulated real-time alert=
+s for suspicious activities, blocked logins, and verified transactions.</p>
+          <div class=3D"fc-tag" data-key=3D"feat4_tag">Live Feed</div>
+        </div>
+        <div class=3D"feature-card fc-purple">
+          <div class=3D"fc-icon">=F0=9F=93=B2</div>
+          <h3 data-key=3D"feat5_h" class=3D"">OTP Simulation</h3>
+          <p data-key=3D"feat5_p" class=3D"">Experience how OTP-based authe=
+ntication works and learn what to never share with strangers.</p>
+          <div class=3D"fc-tag" data-key=3D"feat5_tag">Secure Login</div>
+        </div>
+        <div class=3D"feature-card fc-teal">
+          <div class=3D"fc-icon">=F0=9F=9B=A1</div>
+          <h3 data-key=3D"feat6_h" class=3D"">Security Dashboard</h3>
+          <p data-key=3D"feat6_p" class=3D"">A unified dashboard showing yo=
+ur security status, risk score, and recent activity at a glance.</p>
+          <div class=3D"fc-tag" data-key=3D"feat6_tag">Centralized View</di=
+v>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class=3D"section howit-section" id=3D"how-it-works">
+    <div class=3D"section-inner">
+      <div class=3D"section-label" data-key=3D"how_label">Process</div>
+      <h2 class=3D"section-title" data-key=3D"how_title">How RuralShield Wo=
+rks</h2>
+      <div class=3D"steps-timeline">
+        <div class=3D"step">
+          <div class=3D"step-num">01</div>
+          <div class=3D"step-content">
+            <h3 data-key=3D"step1_h" class=3D"">Login Securely</h3>
+            <p data-key=3D"step1_p" class=3D"">Enter your mobile number and=
+ verify with a simulated OTP. No passwords to remember.</p>
+          </div>
+        </div>
+        <div class=3D"step-line"></div>
+        <div class=3D"step">
+          <div class=3D"step-num">02</div>
+          <div class=3D"step-content">
+            <h3 data-key=3D"step2_h" class=3D"">Simulate Transactions</h3>
+            <p data-key=3D"step2_p" class=3D"">Enter receiver details and a=
+mount. Our engine instantly checks for fraud patterns.</p>
+          </div>
+        </div>
+        <div class=3D"step-line"></div>
+        <div class=3D"step">
+          <div class=3D"step-num">03</div>
+          <div class=3D"step-content">
+            <h3 data-key=3D"step3_h" class=3D"">Check Suspicious Links</h3>
+            <p data-key=3D"step3_p" class=3D"">Paste any URL you received v=
+ia SMS or WhatsApp to verify if it's phishing or safe.</p>
+          </div>
+        </div>
+        <div class=3D"step-line"></div>
+        <div class=3D"step">
+          <div class=3D"step-num">04</div>
+          <div class=3D"step-content">
+            <h3 data-key=3D"step4_h" class=3D"">Learn &amp; Stay Safe</h3>
+            <p data-key=3D"step4_p" class=3D"">Browse awareness tips and se=
+curity alerts to build your cybersecurity knowledge.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class=3D"footer">
+    <div class=3D"footer-inner">
+      <div class=3D"footer-logo">=F0=9F=9B=A1 RuralShield</div>
+      <p data-key=3D"footer_tagline" class=3D"">Protecting rural India's di=
+gital future =E2=80=94 one transaction at a time.</p>
+      <div class=3D"footer-note" data-key=3D"footer_note">=E2=9A=A0 Prototy=
+pe for educational purposes only. Not a real banking product.</div>
+    </div>
+  </footer>
+
+</div><!-- end #landing -->
+
+<!-- =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D LOGIN =
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D -->
+<div id=3D"login" class=3D"page-section hidden">
+  <div class=3D"auth-bg"><div class=3D"auth-grid"></div></div>
+  <div class=3D"auth-container">
+    <div class=3D"auth-card">
+      <div class=3D"auth-header">
+        <button class=3D"back-btn" data-key=3D"back_btn">=E2=86=90 Back</bu=
+tton>
+        <div class=3D"auth-logo">=F0=9F=9B=A1</div>
+        <h2 data-key=3D"login_title" class=3D"">RuralShield Login</h2>
+        <p data-key=3D"login_sub" class=3D"">Secure OTP-based authenticatio=
+n</p>
+      </div>
+      <!-- Step 1: Mobile -->
+      <div id=3D"step-mobile">
+        <div class=3D"form-group">
+          <label data-key=3D"mobile_label" class=3D"">Mobile Number</label>
+          <div class=3D"input-row">
+            <span class=3D"input-prefix">+91</span>
+            <input type=3D"tel" id=3D"mobile-input" data-key-placeholder=3D=
+"mobile_placeholder" placeholder=3D"Enter 10-digit mobile number" maxlength=
+=3D"10">
+          </div>
+          <span class=3D"error-msg" id=3D"mobile-error"></span>
+        </div>
+        <button class=3D"btn btn-primary full-width" data-key=3D"send_otp_b=
+tn">Send OTP =E2=86=92</button>
+        <div class=3D"demo-hint" id=3D"otp-demo-box" style=3D"display:none;=
+">
+          <span data-key=3D"demo_otp_label" class=3D"">=F0=9F=93=B1 Demo OT=
+P:</span> <strong id=3D"demo-otp-display"></strong>
+        </div>
+      </div>
+      <!-- Step 2: OTP -->
+      <div id=3D"step-otp" style=3D"display:none;">
+        <div class=3D"otp-sent-info">
+          <span data-key=3D"otp_sent" class=3D"">=E2=9C=85 OTP sent to +91<=
+/span> <span id=3D"otp-mobile-display"></span>
+        </div>
+        <div class=3D"form-group">
+          <label data-key=3D"otp_label" class=3D"">Enter OTP</label>
+          <div class=3D"otp-inputs">
+            <input type=3D"tel" class=3D"otp-digit" maxlength=3D"1" id=3D"o=
+tp0">
+            <input type=3D"tel" class=3D"otp-digit" maxlength=3D"1" id=3D"o=
+tp1">
+            <input type=3D"tel" class=3D"otp-digit" maxlength=3D"1" id=3D"o=
+tp2">
+            <input type=3D"tel" class=3D"otp-digit" maxlength=3D"1" id=3D"o=
+tp3">
+          </div>
+          <span class=3D"error-msg" id=3D"otp-error"></span>
+        </div>
+        <button class=3D"btn btn-primary full-width" data-key=3D"verify_btn=
+">Verify &amp; Login =E2=86=92</button>
+        <button class=3D"btn btn-ghost full-width" data-key=3D"resend_btn">=
+Resend OTP</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D DASHBO=
+ARD =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D -->
+<div id=3D"dashboard" class=3D"page-section hidden">
+  <nav class=3D"dash-nav">
+    <div class=3D"dash-nav-inner">
+      <div class=3D"logo">
+        <span class=3D"logo-icon">=F0=9F=9B=A1</span>
+        <span class=3D"logo-text">Rural<strong>Shield</strong></span>
+      </div>
+      <div class=3D"dash-user">
+        <span class=3D"user-badge" data-key=3D"secured_badge">=F0=9F=9F=A2 =
+Secured</span>
+        <span class=3D"user-mobile" id=3D"dash-mobile-display"></span>
+        <!-- Language toggle in dashboard -->
+        <button class=3D"lang-toggle">
+          <span class=3D"lang-icon">=F0=9F=8C=90</span>
+          <span id=3D"lang-label-dash">=E0=A4=B9=E0=A4=BF=E0=A4=82=E0=A4=A6=
+=E0=A5=80</span>
+        </button>
+        <button class=3D"btn-danger" data-key=3D"logout_btn">=E2=8F=BB Logo=
+ut</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class=3D"dash-container">
+    <!-- Welcome Bar -->
+    <div class=3D"welcome-bar">
+      <div>
+        <h2 class=3D"welcome-title" data-key=3D"dash_title">Security Dashbo=
+ard</h2>
+        <p class=3D"welcome-sub" data-key=3D"dash_sub">Stay protected. Moni=
+tor your digital safety in real-time.</p>
+      </div>
+      <div style=3D"display:flex;align-items:center;gap:1.5rem;">
+        <div class=3D"risk-meter">
+          <div class=3D"risk-label" data-key=3D"risk_label">Risk Level</div=
+>
+          <div class=3D"risk-value low" data-key=3D"risk_val">LOW</div>
+        </div>
+        <button class=3D"btn-danger" data-key=3D"logout_btn2">=E2=8F=BB Log=
+out</button>
+      </div>
+    </div>
+
+    <!-- Quick Cards -->
+    <div class=3D"quick-cards">
+      <div class=3D"quick-card qc-blue">
+        <div class=3D"qc-icon">=F0=9F=94=8D</div>
+        <div class=3D"qc-info">
+          <div class=3D"qc-title" data-key=3D"qc_fraud_title">Fraud Detecto=
+r</div>
+          <div class=3D"qc-sub" data-key=3D"qc_fraud_sub">Simulate a transa=
+ction</div>
+        </div>
+        <div class=3D"qc-arrow">=E2=86=92</div>
+      </div>
+      <div class=3D"quick-card qc-red">
+        <div class=3D"qc-icon">=F0=9F=95=B5=EF=B8=8F</div>
+        <div class=3D"qc-info">
+          <div class=3D"qc-title" data-key=3D"qc_phish_title">Phishing Chec=
+ker</div>
+          <div class=3D"qc-sub" data-key=3D"qc_phish_sub">Check suspicious =
+links</div>
+        </div>
+        <div class=3D"qc-arrow">=E2=86=92</div>
+      </div>
+      <div class=3D"quick-card qc-green">
+        <div class=3D"qc-icon">=F0=9F=93=9A</div>
+        <div class=3D"qc-info">
+          <div class=3D"qc-title" data-key=3D"qc_tips_title">Awareness Tips=
+</div>
+          <div class=3D"qc-sub" data-key=3D"qc_tips_sub">Learn to stay safe=
+</div>
+        </div>
+        <div class=3D"qc-arrow">=E2=86=92</div>
+      </div>
+      <div class=3D"quick-card qc-orange">
+        <div class=3D"qc-icon">=F0=9F=94=94</div>
+        <div class=3D"qc-info">
+          <div class=3D"qc-title" data-key=3D"qc_alert_title">Security Aler=
+ts</div>
+          <div class=3D"qc-sub" data-key=3D"qc_alert_sub">View recent activ=
+ity</div>
+        </div>
+        <div class=3D"qc-arrow">=E2=86=92</div>
+      </div>
+      <div class=3D"quick-card qc-teal">
+        <div class=3D"qc-icon">=F0=9F=8F=A6</div>
+        <div class=3D"qc-info">
+          <div class=3D"qc-title" data-key=3D"qc_hist_title">Account Activi=
+ty</div>
+          <div class=3D"qc-sub" data-key=3D"qc_hist_sub">Check transaction =
+history</div>
+        </div>
+        <div class=3D"qc-arrow">=E2=86=92</div>
+      </div>
+    </div>
+
+    <!-- Tool Panels -->
+    <div class=3D"tool-panels">
+
+      <!-- FRAUD DETECTION -->
+      <div class=3D"tool-panel" id=3D"tool-fraud">
+        <div class=3D"panel-header">
+          <h3 data-key=3D"fraud_panel_h" class=3D"">=F0=9F=94=8D Fraud Dete=
+ction Simulator</h3>
+          <p data-key=3D"fraud_panel_sub" class=3D"">Enter transaction deta=
+ils to check for potential fraud</p>
+        </div>
+        <div class=3D"panel-body">
+          <div class=3D"form-group">
+            <label data-key=3D"recv_name_label" class=3D"">Receiver Name</l=
+abel>
+            <input type=3D"text" id=3D"recv-name" data-key-placeholder=3D"r=
+ecv_name_ph" placeholder=3D"e.g. Ramesh Kumar">
+            <span class=3D"error-msg" id=3D"recv-name-error"></span>
+          </div>
+          <div class=3D"form-group">
+            <label data-key=3D"recv_upi_label" class=3D"">Receiver UPI ID</=
+label>
+            <input type=3D"text" id=3D"recv-upi" data-key-placeholder=3D"re=
+cv_upi_ph" placeholder=3D"e.g. ramesh@upi">
+            <span class=3D"error-msg" id=3D"recv-upi-error"></span>
+          </div>
+          <div class=3D"form-group">
+            <label data-key=3D"amount_label" class=3D"">Amount (=E2=82=B9)<=
+/label>
+            <input type=3D"text" id=3D"trans-amount" data-key-placeholder=
+=3D"amount_ph" placeholder=3D"e.g. 500">
+            <span class=3D"error-msg" id=3D"trans-amount-error"></span>
+          </div>
+          <button class=3D"btn btn-primary" data-key=3D"check_txn_btn">Chec=
+k Transaction =E2=86=92</button>
+          <div class=3D"result-box" id=3D"fraud-result" style=3D"display:no=
+ne;"></div>
+        </div>
+      </div>
+
+      <!-- PHISHING -->
+      <div class=3D"tool-panel hidden" id=3D"tool-phishing">
+        <div class=3D"panel-header">
+          <h3 data-key=3D"phish_panel_h" class=3D"">=F0=9F=95=B5=EF=B8=8F P=
+hishing Link Checker</h3>
+          <p data-key=3D"phish_panel_sub" class=3D"">Paste a URL to check i=
+f it's safe or a phishing attempt</p>
+        </div>
+        <div class=3D"panel-body">
+          <div class=3D"form-group">
+            <label data-key=3D"url_label" class=3D"">Suspicious URL</label>
+            <input type=3D"text" id=3D"phishing-url" data-key-placeholder=
+=3D"url_ph" placeholder=3D"https://example.com">
+            <span class=3D"error-msg" id=3D"phishing-url-error"></span>
+          </div>
+          <button class=3D"btn btn-primary" data-key=3D"analyze_btn">Analyz=
+e Link =E2=86=92</button>
+          <div class=3D"result-box" id=3D"phishing-result" style=3D"display=
+:none;"></div>
+        </div>
+      </div>
+
+      <!-- TIPS -->
+      <div class=3D"tool-panel hidden" id=3D"tool-tips">
+        <div class=3D"panel-header">
+          <h3 data-key=3D"tips_panel_h" class=3D"">=F0=9F=93=9A Rural Cyber=
+security Awareness</h3>
+          <p data-key=3D"tips_panel_sub" class=3D"">Simple tips to keep you=
+r digital money safe</p>
+        </div>
+        <div class=3D"panel-body">
+          <div class=3D"tips-grid">
+            <div class=3D"tip-card">
+              <div class=3D"tip-icon">=F0=9F=9A=AB</div>
+              <h4 data-key=3D"tip1_h" class=3D"">Never Share Your OTP</h4>
+              <p data-key=3D"tip1_p" class=3D"">Your OTP is private. Never =
+share it with anyone =E2=80=94 not even someone claiming to be from your ba=
+nk.</p>
+            </div>
+            <div class=3D"tip-card">
+              <div class=3D"tip-icon">=F0=9F=93=9E</div>
+              <h4 data-key=3D"tip2_h" class=3D"">Banks Never Call for OTP</=
+h4>
+              <p data-key=3D"tip2_p" class=3D"">Legitimate banks never ask =
+for OTP, PIN, or password over a phone call. Hang up immediately.</p>
+            </div>
+            <div class=3D"tip-card">
+              <div class=3D"tip-icon">=F0=9F=94=97</div>
+              <h4 data-key=3D"tip3_h" class=3D"">Don't Click Unknown Links<=
+/h4>
+              <p data-key=3D"tip3_p" class=3D"">Avoid clicking links receiv=
+ed via SMS, WhatsApp, or email from unknown numbers or senders.</p>
+            </div>
+            <div class=3D"tip-card">
+              <div class=3D"tip-icon">=E2=9C=85</div>
+              <h4 data-key=3D"tip4_h" class=3D"">Verify UPI Before Paying</=
+h4>
+              <p data-key=3D"tip4_p" class=3D"">Always double-check the rec=
+eiver's UPI ID and name before confirming any payment.</p>
+            </div>
+            <div class=3D"tip-card">
+              <div class=3D"tip-icon">=F0=9F=94=91</div>
+              <h4 data-key=3D"tip5_h" class=3D"">Use Strong Passwords</h4>
+              <p data-key=3D"tip5_p" class=3D"">Use a mix of letters, numbe=
+rs, and symbols. Never use your name, birthday, or "1234" as password.</p>
+            </div>
+            <div class=3D"tip-card">
+              <div class=3D"tip-icon">=F0=9F=8F=86</div>
+              <h4 data-key=3D"tip6_h" class=3D"">Beware of Lottery Scams</h=
+4>
+              <p data-key=3D"tip6_p" class=3D"">If you haven't bought a lot=
+tery ticket, you cannot have won one. "Free prize" messages are scams.</p>
+            </div>
+            <div class=3D"tip-card">
+              <div class=3D"tip-icon">=F0=9F=93=B2</div>
+              <h4 data-key=3D"tip7_h" class=3D"">Lock Your Phone</h4>
+              <p data-key=3D"tip7_p" class=3D"">Always keep your phone scre=
+en locked with a PIN or fingerprint to prevent unauthorized access.</p>
+            </div>
+            <div class=3D"tip-card">
+              <div class=3D"tip-icon">=F0=9F=8F=A6</div>
+              <h4 data-key=3D"tip8_h" class=3D"">Use Official Banking Apps<=
+/h4>
+              <p data-key=3D"tip8_p" class=3D"">Only download your bank's a=
+pp from Google Play Store or Apple App Store =E2=80=94 never from websites.=
+</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ALERTS -->
+      <div class=3D"tool-panel hidden" id=3D"tool-alerts">
+        <div class=3D"panel-header">
+          <h3 data-key=3D"alerts_panel_h" class=3D"">=F0=9F=94=94 Security =
+Alerts</h3>
+          <p data-key=3D"alerts_panel_sub" class=3D"">Recent security activ=
+ity from your account</p>
+        </div>
+        <div class=3D"panel-body">
+          <div class=3D"alerts-list" id=3D"alerts-list"></div>
+          <button class=3D"btn btn-outline" style=3D"margin-top:1rem;" data=
+-key=3D"refresh_btn">=E2=86=BB Refresh Alerts</button>
+        </div>
+      </div>
+
+      <!-- ACCOUNT TRANSACTION HISTORY -->
+      <div class=3D"tool-panel hidden" id=3D"tool-history">
+        <div class=3D"panel-header">
+          <h3 data-key=3D"hist_panel_h" class=3D"">=F0=9F=8F=A6 Check Accou=
+nt Activity</h3>
+          <p data-key=3D"hist_panel_sub" class=3D"">Simulate your bank tran=
+saction history and detect suspicious transactions</p>
+        </div>
+        <div class=3D"panel-body">
+          <div class=3D"acc-form-row">
+            <div class=3D"form-group" style=3D"flex:1;margin-bottom:0;">
+              <label data-key=3D"acc_label" class=3D"">Account Number</labe=
+l>
+              <input type=3D"tel" id=3D"acc-number" data-key-placeholder=3D=
+"acc_ph" placeholder=3D"Enter 10-16 digit account number" maxlength=3D"16">
+              <span class=3D"error-msg" id=3D"acc-number-error"></span>
+            </div>
+            <button class=3D"btn btn-primary acc-submit-btn" data-key=3D"vi=
+ew_txn_btn">View Transactions =E2=86=92</button>
+          </div>
+          <div id=3D"txn-result-area" style=3D"display:none;">
+            <div class=3D"txn-header-bar">
+              <div class=3D"txn-acc-info">
+                <span class=3D"txn-acc-label" data-key=3D"acc_display_label=
+">Account</span>
+                <span class=3D"txn-acc-num" id=3D"txn-acc-display"></span>
+              </div>
+              <div class=3D"txn-summary" id=3D"txn-summary"></div>
+            </div>
+            <div class=3D"txn-table-wrapper">
+              <table class=3D"txn-table" id=3D"txn-table">
+                <thead>
+                  <tr>
+                    <th data-key=3D"th_date" class=3D"">Date</th>
+                    <th data-key=3D"th_type" class=3D"">Type</th>
+                    <th data-key=3D"th_amount" class=3D"">Amount</th>
+                    <th data-key=3D"th_party" class=3D"">Receiver / Sender<=
+/th>
+                    <th data-key=3D"th_status" class=3D"">Status</th>
+                  </tr>
+                </thead>
+                <tbody id=3D"txn-tbody"></tbody>
+              </table>
+            </div>
+            <div class=3D"txn-legend">
+              <span class=3D"legend-item"><span class=3D"badge badge-safe" =
+data-key=3D"legend_safe">=E2=9C=94 Verified</span> <span data-key=3D"legend=
+_safe_text" class=3D"">Safe transaction</span></span>
+              <span class=3D"legend-item"><span class=3D"badge badge-susp" =
+data-key=3D"legend_susp">=E2=9A=A0 Suspicious</span> <span data-key=3D"lege=
+nd_susp_text" class=3D"">High risk =E2=80=94 review immediately</span></spa=
+n>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end tool-panels -->
+  </div><!-- end dash-container -->
+</div><!-- end dashboard -->
+
+<!-- Loading Overlay -->
+<div class=3D"loading-overlay hidden" id=3D"loading-overlay">
+  <div class=3D"loader-card">
+    <div class=3D"spinner"></div>
+    <p id=3D"loader-text">Analyzing...</p>
+  </div>
+</div>
+
+
+
+</body></html>
+------MultipartBoundary--RrbKa8x2pMBV2S4IzAPx50awzxpzxbb9ro1AMRRsYD----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap
+
+@charset "utf-8";
+
+@font-face { font-family: "DM Sans"; font-style: italic; font-weight: 300; =
+font-display: swap; src: url("https://fonts.gstatic.com/s/dmsans/v17/rP2rp2=
+ywxg089UriCZaSExd86J3t9jz86Mvy4qCRAL19DksVat_XDV36TGc5pg.woff2") format("wo=
+ff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF=
+, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A=
+0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "DM Sans"; font-style: italic; font-weight: 300; =
+font-display: swap; src: url("https://fonts.gstatic.com/s/dmsans/v17/rP2rp2=
+ywxg089UriCZaSExd86J3t9jz86Mvy4qCRAL19DksVat_XDV30TGc.woff2") format("woff2=
+"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC=
+, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,=
+ U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 300; =
+font-display: swap; src: url("https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2=
+ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2") format("woff2"); unicode-range=
+: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+32=
+9, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0,=
+ U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 300; =
+font-display: swap; src: url("https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2=
+ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2") format("woff2"); unicode-range: U=
++0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+32=
+9, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+F=
+FFD; }
+
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 400; =
+font-display: swap; src: url("https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2=
+ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2") format("woff2"); unicode-range=
+: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+32=
+9, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0,=
+ U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 400; =
+font-display: swap; src: url("https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2=
+ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2") format("woff2"); unicode-range: U=
++0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+32=
+9, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+F=
+FFD; }
+
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 500; =
+font-display: swap; src: url("https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2=
+ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2") format("woff2"); unicode-range=
+: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+32=
+9, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0,=
+ U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 500; =
+font-display: swap; src: url("https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2=
+ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2") format("woff2"); unicode-range: U=
++0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+32=
+9, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+F=
+FFD; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-=
+weight: 400; font-stretch: 100%; font-display: swap; src: url("https://font=
+s.gstatic.com/s/notosansdevanagari/v30/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3Na=
+V_SNmI0b8QQCQmHN5TV_9qo.woff2") format("woff2"); unicode-range: U+900-97F, =
+U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8=
+E0-A8FF, U+11B00-11B09; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-=
+weight: 400; font-stretch: 100%; font-display: swap; src: url("https://font=
+s.gstatic.com/s/notosansdevanagari/v30/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3Na=
+V_SNmI0b8QQCQmHN6jV_9qo.woff2") format("woff2"); unicode-range: U+100-2BA, =
+U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DB=
+F, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C=
+60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-=
+weight: 400; font-stretch: 100%; font-display: swap; src: url("https://font=
+s.gstatic.com/s/notosansdevanagari/v30/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3Na=
+V_SNmI0b8QQCQmHN5DV_.woff2") format("woff2"); unicode-range: U+0-FF, U+131,=
+ U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206=
+F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-=
+weight: 500; font-stretch: 100%; font-display: swap; src: url("https://font=
+s.gstatic.com/s/notosansdevanagari/v30/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3Na=
+V_SNmI0b8QQCQmHN5TV_9qo.woff2") format("woff2"); unicode-range: U+900-97F, =
+U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8=
+E0-A8FF, U+11B00-11B09; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-=
+weight: 500; font-stretch: 100%; font-display: swap; src: url("https://font=
+s.gstatic.com/s/notosansdevanagari/v30/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3Na=
+V_SNmI0b8QQCQmHN6jV_9qo.woff2") format("woff2"); unicode-range: U+100-2BA, =
+U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DB=
+F, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C=
+60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-=
+weight: 500; font-stretch: 100%; font-display: swap; src: url("https://font=
+s.gstatic.com/s/notosansdevanagari/v30/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3Na=
+V_SNmI0b8QQCQmHN5DV_.woff2") format("woff2"); unicode-range: U+0-FF, U+131,=
+ U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206=
+F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-=
+weight: 600; font-stretch: 100%; font-display: swap; src: url("https://font=
+s.gstatic.com/s/notosansdevanagari/v30/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3Na=
+V_SNmI0b8QQCQmHN5TV_9qo.woff2") format("woff2"); unicode-range: U+900-97F, =
+U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8=
+E0-A8FF, U+11B00-11B09; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-=
+weight: 600; font-stretch: 100%; font-display: swap; src: url("https://font=
+s.gstatic.com/s/notosansdevanagari/v30/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3Na=
+V_SNmI0b8QQCQmHN6jV_9qo.woff2") format("woff2"); unicode-range: U+100-2BA, =
+U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DB=
+F, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C=
+60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-=
+weight: 600; font-stretch: 100%; font-display: swap; src: url("https://font=
+s.gstatic.com/s/notosansdevanagari/v30/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3Na=
+V_SNmI0b8QQCQmHN5DV_.woff2") format("woff2"); unicode-range: U+0-FF, U+131,=
+ U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206=
+F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-=
+weight: 700; font-stretch: 100%; font-display: swap; src: url("https://font=
+s.gstatic.com/s/notosansdevanagari/v30/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3Na=
+V_SNmI0b8QQCQmHN5TV_9qo.woff2") format("woff2"); unicode-range: U+900-97F, =
+U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8=
+E0-A8FF, U+11B00-11B09; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-=
+weight: 700; font-stretch: 100%; font-display: swap; src: url("https://font=
+s.gstatic.com/s/notosansdevanagari/v30/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3Na=
+V_SNmI0b8QQCQmHN6jV_9qo.woff2") format("woff2"); unicode-range: U+100-2BA, =
+U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DB=
+F, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C=
+60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-=
+weight: 700; font-stretch: 100%; font-display: swap; src: url("https://font=
+s.gstatic.com/s/notosansdevanagari/v30/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3Na=
+V_SNmI0b8QQCQmHN5DV_.woff2") format("woff2"); unicode-range: U+0-FF, U+131,=
+ U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206=
+F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-=
+weight: 800; font-stretch: 100%; font-display: swap; src: url("https://font=
+s.gstatic.com/s/notosansdevanagari/v30/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3Na=
+V_SNmI0b8QQCQmHN5TV_9qo.woff2") format("woff2"); unicode-range: U+900-97F, =
+U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8=
+E0-A8FF, U+11B00-11B09; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-=
+weight: 800; font-stretch: 100%; font-display: swap; src: url("https://font=
+s.gstatic.com/s/notosansdevanagari/v30/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3Na=
+V_SNmI0b8QQCQmHN6jV_9qo.woff2") format("woff2"); unicode-range: U+100-2BA, =
+U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DB=
+F, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C=
+60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-=
+weight: 800; font-stretch: 100%; font-display: swap; src: url("https://font=
+s.gstatic.com/s/notosansdevanagari/v30/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3Na=
+V_SNmI0b8QQCQmHN5DV_.woff2") format("woff2"); unicode-range: U+0-FF, U+131,=
+ U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206=
+F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Syne; font-style: normal; font-weight: 400; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm=
+2NL9Hz_.woff2") format("woff2"); unicode-range: U+370-377, U+37A-37F, U+384=
+-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: Syne; font-style: normal; font-weight: 400; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm=
+25L9Hz_.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7=
+-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, =
+U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-=
+A7FF; }
+
+@font-face { font-family: Syne; font-style: normal; font-weight: 400; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm=
+2BL9A.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2=
+BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+21=
+22, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Syne; font-style: normal; font-weight: 600; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm=
+2NL9Hz_.woff2") format("woff2"); unicode-range: U+370-377, U+37A-37F, U+384=
+-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: Syne; font-style: normal; font-weight: 600; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm=
+25L9Hz_.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7=
+-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, =
+U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-=
+A7FF; }
+
+@font-face { font-family: Syne; font-style: normal; font-weight: 600; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm=
+2BL9A.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2=
+BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+21=
+22, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Syne; font-style: normal; font-weight: 700; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm=
+2NL9Hz_.woff2") format("woff2"); unicode-range: U+370-377, U+37A-37F, U+384=
+-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: Syne; font-style: normal; font-weight: 700; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm=
+25L9Hz_.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7=
+-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, =
+U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-=
+A7FF; }
+
+@font-face { font-family: Syne; font-style: normal; font-weight: 700; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm=
+2BL9A.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2=
+BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+21=
+22, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Syne; font-style: normal; font-weight: 800; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm=
+2NL9Hz_.woff2") format("woff2"); unicode-range: U+370-377, U+37A-37F, U+384=
+-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: Syne; font-style: normal; font-weight: 800; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm=
+25L9Hz_.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7=
+-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, =
+U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-=
+A7FF; }
+
+@font-face { font-family: Syne; font-style: normal; font-weight: 800; font-=
+display: swap; src: url("https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm=
+2BL9A.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2=
+BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+21=
+22, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+------MultipartBoundary--RrbKa8x2pMBV2S4IzAPx50awzxpzxbb9ro1AMRRsYD----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://anshika-hackathonn.vercel.app/style.css
+
+@charset "utf-8";
+
+:root { --primary: #1a6bff; --primary-dark: #0048d4; --primary-light: #e8f0=
+ff; --danger: #e53e3e; --danger-light: #fff5f5; --success: #22863a; --succe=
+ss-light: #f0fff4; --warning: #d97706; --warning-light: #fffbeb; --bg: #0b0=
+f1a; --bg-card: #111827; --bg-card2: #1a2235; --border: rgba(255,255,255,0.=
+08); --text: #f1f5f9; --text-muted: #94a3b8; --font-head: 'Syne', sans-seri=
+f; --font-body: 'DM Sans', sans-serif; --radius: 16px; --radius-sm: 10px; -=
+-shadow: 0 4px 32px rgba(0,0,0,0.35); --shadow-card: 0 2px 16px rgba(0,0,0,=
+0.25); }
+
+*, ::before, ::after { box-sizing: border-box; margin: 0px; padding: 0px; }
+
+html { scroll-behavior: smooth; }
+
+body { font-family: var(--font-body); background: var(--bg); color: var(--t=
+ext); line-height: 1.6; overflow-x: hidden; }
+
+h1, h2, h3, h4, h5 { font-family: var(--font-head); line-height: 1.2; }
+
+a { text-decoration: none; color: inherit; }
+
+img { max-width: 100%; }
+
+.hidden { display: none !important; }
+
+.navbar { position: fixed; top: 0px; left: 0px; right: 0px; z-index: 100; p=
+adding: 0px 2rem; height: 68px; background: rgba(11, 15, 26, 0.85); backdro=
+p-filter: blur(16px); border-bottom: 1px solid var(--border); display: flex=
+; align-items: center; }
+
+.nav-inner { max-width: 1200px; margin: 0px auto; width: 100%; display: fle=
+x; align-items: center; justify-content: space-between; }
+
+.logo { display: flex; align-items: center; gap: 0.5rem; font-family: var(-=
+-font-head); font-size: 1.25rem; letter-spacing: -0.5px; }
+
+.logo-icon { font-size: 1.5rem; }
+
+.logo-text strong { color: var(--primary); }
+
+.nav-links { list-style: none; display: flex; align-items: center; gap: 2re=
+m; }
+
+.nav-link { font-size: 0.9rem; font-weight: 500; color: var(--text-muted); =
+transition: color 0.2s; }
+
+.nav-link:hover { color: var(--text); }
+
+.nav-cta { background: var(--primary); padding: 0.45rem 1.2rem; border-radi=
+us: 50px; font-weight: 600; color: rgb(255, 255, 255) !important; transitio=
+n: background 0.2s, transform 0.2s !important; }
+
+.nav-cta:hover { transform: translateY(-1px); background: var(--primary-dar=
+k) !important; }
+
+.hamburger { display: none; background: none; border: none; color: var(--te=
+xt); font-size: 1.5rem; cursor: pointer; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; =
+padding: 0.75rem 1.75rem; border-radius: 50px; font-family: var(--font-head=
+); font-size: 0.95rem; font-weight: 600; cursor: pointer; border: none; tra=
+nsition: 0.2s; letter-spacing: 0.2px; }
+
+.btn-primary { background: var(--primary); color: rgb(255, 255, 255); box-s=
+hadow: rgba(26, 107, 255, 0.35) 0px 4px 20px; }
+
+.btn-primary:hover { background: var(--primary-dark); transform: translateY=
+(-2px); box-shadow: rgba(26, 107, 255, 0.5) 0px 6px 24px; }
+
+.btn-outline { background: transparent; color: var(--text); border: 1px sol=
+id var(--border); }
+
+.btn-outline:hover { border-color: var(--primary); color: var(--primary); t=
+ransform: translateY(-2px); }
+
+.btn-ghost { background: transparent; color: var(--text-muted); border: 1px=
+ solid transparent; }
+
+.btn-ghost:hover { color: var(--primary); background: var(--primary-light);=
+ }
+
+.btn-danger { background: var(--danger); color: rgb(255, 255, 255); box-sha=
+dow: rgba(229, 62, 62, 0.3) 0px 4px 16px; }
+
+.btn-danger:hover { background: rgb(197, 48, 48); transform: translateY(-1p=
+x); box-shadow: rgba(229, 62, 62, 0.45) 0px 6px 20px; }
+
+.btn-sm { padding: 0.4rem 1rem; font-size: 0.82rem; }
+
+.full-width { width: 100%; margin-top: 0.5rem; }
+
+.hero { min-height: 100vh; display: flex; align-items: center; padding: 120=
+px 2rem 80px; position: relative; overflow: hidden; }
+
+.hero-bg-grid { position: absolute; inset: 0px; background-image: linear-gr=
+adient(rgba(26, 107, 255, 0.05) 1px, transparent 1px), linear-gradient(90de=
+g, rgba(26, 107, 255, 0.05) 1px, transparent 1px); background-size: 60px 60=
+px; pointer-events: none; }
+
+.hero-glow { position: absolute; top: 20%; left: 50%; transform: translateX=
+(-50%); width: 600px; height: 400px; background: radial-gradient(rgba(26, 1=
+07, 255, 0.15) 0%, transparent 70%); pointer-events: none; }
+
+.hero-content { max-width: 1200px; margin: 0px auto; width: 100%; display: =
+grid; grid-template-columns: 1fr 420px; gap: 4rem; align-items: center; pos=
+ition: relative; z-index: 1; }
+
+.hero-badge { display: inline-flex; align-items: center; gap: 0.5rem; backg=
+round: rgba(26, 107, 255, 0.12); border: 1px solid rgba(26, 107, 255, 0.3);=
+ color: rgb(126, 179, 255); padding: 0.35rem 1rem; border-radius: 50px; fon=
+t-size: 0.82rem; font-weight: 500; margin-bottom: 1.5rem; width: fit-conten=
+t; animation: 0.6s ease 0s 1 normal both running fadeInUp; }
+
+.hero-title { font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 800; line=
+-height: 1.1; margin-bottom: 1.5rem; animation: 0.7s ease 0.1s 1 normal bot=
+h running fadeInUp; }
+
+.highlight { background: linear-gradient(135deg, rgb(26, 107, 255), rgb(0, =
+198, 255)) text; -webkit-text-fill-color: transparent; }
+
+.hero-sub { font-size: 1.1rem; color: var(--text-muted); max-width: 500px; =
+margin-bottom: 2.5rem; font-weight: 300; animation: 0.7s ease 0.2s 1 normal=
+ both running fadeInUp; }
+
+.hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 3=
+rem; animation: 0.7s ease 0.3s 1 normal both running fadeInUp; }
+
+.hero-stats { display: flex; align-items: center; gap: 2rem; animation: 0.7=
+s ease 0.4s 1 normal both running fadeInUp; }
+
+.stat { display: flex; flex-direction: column; }
+
+.stat-num { font-family: var(--font-head); font-size: 1.6rem; font-weight: =
+800; color: var(--primary); }
+
+.stat-label { font-size: 0.78rem; color: var(--text-muted); }
+
+.stat-divider { width: 1px; height: 40px; background: var(--border); }
+
+.hero-visual { position: relative; width: 360px; height: 360px; display: fl=
+ex; align-items: center; justify-content: center; animation: 1s ease 0.5s 1=
+ normal both running fadeIn; }
+
+.shield-ring { position: absolute; border-radius: 50%; border: 1px solid rg=
+ba(26, 107, 255, 0.2); animation: auto linear 0s infinite normal none runni=
+ng rotate; }
+
+.ring-1 { width: 280px; height: 280px; animation-duration: 20s; }
+
+.ring-2 { width: 200px; height: 200px; animation-duration: 15s; animation-d=
+irection: reverse; border-color: rgba(0, 198, 255, 0.2); }
+
+.ring-3 { width: 340px; height: 340px; animation-duration: 30s; border-styl=
+e: dashed; }
+
+.shield-core { font-size: 5rem; z-index: 2; filter: drop-shadow(rgba(26, 10=
+7, 255, 0.5) 0px 0px 30px); animation: 3s ease-in-out 0s infinite normal no=
+ne running pulse; }
+
+.orbit-dot { position: absolute; font-size: 1.5rem; background: var(--bg-ca=
+rd2); border: 1px solid var(--border); border-radius: 50%; width: 48px; hei=
+ght: 48px; display: flex; align-items: center; justify-content: center; box=
+-shadow: var(--shadow-card); animation: 3s ease-in-out 0s infinite normal n=
+one running floatDot; }
+
+.dot-1 { top: 30px; right: 40px; animation-delay: 0s; }
+
+.dot-2 { bottom: 60px; left: 20px; animation-delay: 1s; }
+
+.dot-3 { bottom: 30px; right: 20px; animation-delay: 2s; }
+
+.section { padding: 100px 2rem; }
+
+.section-inner { max-width: 1200px; margin: 0px auto; }
+
+.section-label { display: inline-block; color: var(--primary); font-family:=
+ var(--font-head); font-size: 0.82rem; font-weight: 700; letter-spacing: 2p=
+x; text-transform: uppercase; margin-bottom: 1rem; padding: 0.3rem 1rem; ba=
+ckground: rgba(26, 107, 255, 0.1); border-radius: 50px; border: 1px solid r=
+gba(26, 107, 255, 0.2); }
+
+.section-title { font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 800;=
+ margin-bottom: 3rem; max-width: 560px; }
+
+.problem-section { background: var(--bg-card); border-top: 1px solid var(--=
+border); border-bottom: 1px solid var(--border); }
+
+.problem-grid { display: grid; grid-template-columns: repeat(auto-fit, minm=
+ax(240px, 1fr)); gap: 1.5rem; }
+
+.problem-card { background: var(--bg); border: 1px solid var(--border); bor=
+der-radius: var(--radius); padding: 2rem; transition: border-color 0.3s, tr=
+ansform 0.3s; }
+
+.problem-card:hover { border-color: rgba(26, 107, 255, 0.4); transform: tra=
+nslateY(-4px); }
+
+.prob-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+
+.problem-card h3 { font-size: 1.1rem; margin-bottom: 0.75rem; }
+
+.problem-card p { color: var(--text-muted); font-size: 0.9rem; }
+
+.features-grid { display: grid; grid-template-columns: repeat(auto-fit, min=
+max(280px, 1fr)); gap: 1.5rem; }
+
+.feature-card { background: var(--bg-card); border: 1px solid var(--border)=
+; border-radius: var(--radius); padding: 2rem; position: relative; overflow=
+: hidden; transition: transform 0.3s, box-shadow 0.3s; }
+
+.feature-card::before { content: ""; position: absolute; top: 0px; left: 0p=
+x; right: 0px; height: 3px; border-radius: var(--radius) var(--radius) 0 0;=
+ }
+
+.fc-blue::before { background: var(--primary); }
+
+.fc-red::before { background: var(--danger); }
+
+.fc-green::before { background: rgb(34, 134, 58); }
+
+.fc-orange::before { background: var(--warning); }
+
+.fc-purple::before { background: rgb(124, 58, 237); }
+
+.fc-teal::before { background: rgb(8, 145, 178); }
+
+.feature-card:hover { transform: translateY(-6px); box-shadow: var(--shadow=
+); }
+
+.fc-icon { font-size: 2.5rem; margin-bottom: 1.25rem; }
+
+.feature-card h3 { font-size: 1.1rem; margin-bottom: 0.75rem; }
+
+.feature-card p { color: var(--text-muted); font-size: 0.9rem; margin-botto=
+m: 1.25rem; }
+
+.fc-tag { display: inline-block; font-size: 0.75rem; background: rgba(255, =
+255, 255, 0.06); border: 1px solid var(--border); padding: 0.2rem 0.75rem; =
+border-radius: 50px; color: var(--text-muted); }
+
+.howit-section { background: var(--bg-card); border-top: 1px solid var(--bo=
+rder); border-bottom: 1px solid var(--border); }
+
+.steps-timeline { display: flex; align-items: flex-start; gap: 0px; flex-wr=
+ap: wrap; }
+
+.step { flex: 1 1 0%; min-width: 200px; padding: 1.5rem; background: var(--=
+bg); border: 1px solid var(--border); border-radius: var(--radius); transit=
+ion: border-color 0.3s; }
+
+.step:hover { border-color: rgba(26, 107, 255, 0.4); }
+
+.step-line { width: 40px; height: 2px; background: linear-gradient(90deg, v=
+ar(--primary), transparent); align-self: center; flex-shrink: 0; }
+
+.step-num { font-family: var(--font-head); font-size: 2.5rem; font-weight: =
+800; color: rgba(26, 107, 255, 0.25); margin-bottom: 0.75rem; }
+
+.step-content h3 { font-size: 1rem; margin-bottom: 0.5rem; }
+
+.step-content p { font-size: 0.85rem; color: var(--text-muted); }
+
+.footer { background: var(--bg); border-top: 1px solid var(--border); paddi=
+ng: 3rem 2rem; text-align: center; }
+
+.footer-inner { max-width: 600px; margin: 0px auto; }
+
+.footer-logo { font-family: var(--font-head); font-size: 1.5rem; font-weigh=
+t: 800; margin-bottom: 1rem; }
+
+.footer p { color: var(--text-muted); margin-bottom: 1rem; }
+
+.footer-note { font-size: 0.78rem; color: rgba(255, 255, 255, 0.3); }
+
+.page-section { min-height: 100vh; }
+
+.auth-bg { position: fixed; inset: 0px; background: var(--bg); z-index: 0; =
+}
+
+.auth-grid { position: absolute; inset: 0px; background-image: linear-gradi=
+ent(rgba(26, 107, 255, 0.04) 1px, transparent 1px), linear-gradient(90deg, =
+rgba(26, 107, 255, 0.04) 1px, transparent 1px); background-size: 50px 50px;=
+ }
+
+.auth-container { position: relative; z-index: 1; display: flex; align-item=
+s: center; justify-content: center; min-height: 100vh; padding: 2rem; }
+
+.auth-card { background: var(--bg-card); border: 1px solid var(--border); b=
+order-radius: 24px; padding: 2.5rem; width: 100%; max-width: 420px; box-sha=
+dow: rgba(0, 0, 0, 0.5) 0px 8px 64px; }
+
+.auth-header { text-align: center; margin-bottom: 2rem; }
+
+.back-btn { position: absolute; top: -0.5rem; left: 0px; background: none; =
+border: none; color: var(--text-muted); font-family: var(--font-body); font=
+-size: 0.9rem; cursor: pointer; padding: 0px; transition: color 0.2s; }
+
+.back-btn:hover { color: var(--primary); }
+
+.auth-header { position: relative; padding-top: 1.5rem; }
+
+.auth-logo { font-size: 3rem; margin-bottom: 1rem; }
+
+.auth-header h2 { font-size: 1.6rem; font-weight: 800; margin-bottom: 0.4re=
+m; }
+
+.auth-header p { color: var(--text-muted); font-size: 0.9rem; }
+
+.form-group { margin-bottom: 1.25rem; }
+
+.form-group label { display: block; font-size: 0.85rem; font-weight: 500; c=
+olor: var(--text-muted); margin-bottom: 0.5rem; }
+
+.form-group input { width: 100%; padding: 0.8rem 1rem; background: var(--bg=
+); border: 1px solid var(--border); border-radius: var(--radius-sm); color:=
+ var(--text); font-family: var(--font-body); font-size: 1rem; transition: b=
+order-color 0.2s, box-shadow 0.2s; outline: none; }
+
+.form-group input::placeholder { color: rgba(148, 163, 184, 0.5); }
+
+.form-group input:focus { border-color: var(--primary); box-shadow: rgba(26=
+, 107, 255, 0.12) 0px 0px 0px 3px; }
+
+.form-group input.input-error { border-color: var(--danger); }
+
+.input-row { display: flex; align-items: center; background: var(--bg); bor=
+der: 1px solid var(--border); border-radius: var(--radius-sm); overflow: hi=
+dden; transition: border-color 0.2s, box-shadow 0.2s; }
+
+.input-row:focus-within { border-color: var(--primary); box-shadow: rgba(26=
+, 107, 255, 0.12) 0px 0px 0px 3px; }
+
+.input-prefix { padding: 0.8rem 0.75rem; color: var(--text-muted); font-siz=
+e: 0.9rem; font-weight: 500; background: rgba(255, 255, 255, 0.04); border-=
+right: 1px solid var(--border); white-space: nowrap; }
+
+.input-row input { flex: 1 1 0%; border: none; border-radius: 0px; box-shad=
+ow: none !important; }
+
+.input-row input:focus { box-shadow: none !important; border: none !importa=
+nt; }
+
+.error-msg { display: block; font-size: 0.78rem; color: var(--danger); marg=
+in-top: 0.3rem; min-height: 1em; }
+
+.otp-inputs { display: flex; gap: 0.75rem; justify-content: center; margin:=
+ 0.5rem 0px; }
+
+.otp-digit { height: 60px; text-align: center; font-size: 1.5rem; font-weig=
+ht: 700; width: 60px !important; padding: 0px !important; border-radius: 12=
+px !important; font-family: var(--font-head) !important; }
+
+.otp-sent-info { background: rgba(34, 134, 58, 0.1); border: 1px solid rgba=
+(34, 134, 58, 0.3); color: rgb(74, 222, 128); border-radius: var(--radius-s=
+m); padding: 0.75rem 1rem; font-size: 0.88rem; margin-bottom: 1.25rem; text=
+-align: center; }
+
+.demo-hint { margin-top: 1rem; background: rgba(26, 107, 255, 0.1); border:=
+ 1px solid rgba(26, 107, 255, 0.25); border-radius: var(--radius-sm); paddi=
+ng: 0.75rem 1rem; text-align: center; font-size: 0.88rem; color: rgb(126, 1=
+79, 255); animation: 0.4s ease 0s 1 normal none running fadeIn; }
+
+.demo-hint strong { font-size: 1.4rem; font-family: var(--font-head); lette=
+r-spacing: 6px; }
+
+.dash-nav { position: sticky; top: 0px; z-index: 50; background: rgba(11, 1=
+5, 26, 0.97); backdrop-filter: blur(12px); border-bottom: 1px solid var(--b=
+order); padding: 0px 2rem; height: 68px; display: flex; align-items: center=
+; }
+
+.dash-nav-inner { width: 100%; display: flex; align-items: center; justify-=
+content: space-between; gap: 2rem; }
+
+.dash-nav-links { display: flex; align-items: center; gap: 1.75rem; }
+
+.dash-nav-link { font-size: 0.88rem; font-weight: 500; color: var(--text-mu=
+ted); text-decoration: none; transition: color 0.2s; }
+
+.dash-nav-link:hover { color: var(--text); }
+
+.dash-user { display: flex; align-items: center; gap: 0.85rem; flex-shrink:=
+ 0; }
+
+.user-badge { font-size: 0.78rem; font-weight: 600; color: rgb(74, 222, 128=
+); background: rgba(34, 197, 94, 0.12); border: 1px solid rgba(34, 197, 94,=
+ 0.3); padding: 0.25rem 0.75rem; border-radius: 50px; white-space: nowrap; =
+}
+
+.user-mobile { font-size: 0.85rem; color: var(--text-muted); white-space: n=
+owrap; }
+
+.btn-danger { background: rgb(220, 38, 38) !important; color: rgb(255, 255,=
+ 255) !important; border: 2px solid rgb(220, 38, 38) !important; font-famil=
+y: var(--font-head) !important; font-weight: 700 !important; font-size: 0.8=
+5rem !important; padding: 0.45rem 1.1rem !important; border-radius: 50px !i=
+mportant; cursor: pointer !important; white-space: nowrap !important; flex-=
+shrink: 0 !important; box-shadow: rgba(220, 38, 38, 0.4) 0px 2px 14px !impo=
+rtant; transition: 0.2s !important; display: inline-flex !important; align-=
+items: center !important; gap: 0.35rem !important; }
+
+.btn-danger:hover { background: rgb(185, 28, 28) !important; border-color: =
+rgb(185, 28, 28) !important; transform: translateY(-1px) !important; box-sh=
+adow: rgba(220, 38, 38, 0.55) 0px 4px 20px !important; }
+
+.dash-container { max-width: 1200px; margin: 0px auto; padding: 2.5rem 2rem=
+; }
+
+.welcome-bar { display: flex; align-items: center; justify-content: space-b=
+etween; margin-bottom: 2rem; background: var(--bg-card); border: 1px solid =
+var(--border); border-radius: var(--radius); padding: 1.5rem 2rem; }
+
+.welcome-title { font-size: 1.6rem; font-weight: 800; margin-bottom: 0.25re=
+m; }
+
+.welcome-sub { color: var(--text-muted); font-size: 0.9rem; }
+
+.risk-meter { text-align: center; }
+
+.risk-label { font-size: 0.75rem; color: var(--text-muted); text-transform:=
+ uppercase; letter-spacing: 1px; margin-bottom: 0.25rem; }
+
+.risk-value { font-family: var(--font-head); font-size: 1.5rem; font-weight=
+: 800; }
+
+.risk-value.low { color: rgb(74, 222, 128); }
+
+.risk-value.high { color: var(--danger); }
+
+.quick-cards { display: grid; grid-template-columns: repeat(auto-fit, minma=
+x(240px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+
+.quick-card { display: flex; align-items: center; gap: 1rem; padding: 1.25r=
+em 1.5rem; background: var(--bg-card); border: 1px solid var(--border); bor=
+der-radius: var(--radius); cursor: pointer; transition: 0.2s; position: rel=
+ative; overflow: hidden; }
+
+.quick-card::before { content: ""; position: absolute; left: 0px; top: 0px;=
+ bottom: 0px; width: 4px; border-radius: 4px 0px 0px 4px; }
+
+.qc-blue::before { background: var(--primary); }
+
+.qc-red::before { background: var(--danger); }
+
+.qc-green::before { background: rgb(34, 134, 58); }
+
+.qc-orange::before { background: var(--warning); }
+
+.quick-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-c=
+ard); border-color: rgba(255, 255, 255, 0.15); }
+
+.quick-card.active { border-color: var(--primary); box-shadow: rgba(26, 107=
+, 255, 0.2) 0px 0px 0px 2px; }
+
+.qc-icon { font-size: 1.75rem; flex-shrink: 0; }
+
+.qc-info { flex: 1 1 0%; }
+
+.qc-title { font-family: var(--font-head); font-weight: 700; font-size: 0.9=
+5rem; }
+
+.qc-sub { font-size: 0.78rem; color: var(--text-muted); }
+
+.qc-arrow { font-size: 1.1rem; color: var(--text-muted); transition: transf=
+orm 0.2s; }
+
+.quick-card:hover .qc-arrow { transform: translateX(4px); color: var(--prim=
+ary); }
+
+.tool-panels { }
+
+.tool-panel { background: var(--bg-card); border: 1px solid var(--border); =
+border-radius: var(--radius); overflow: hidden; animation: 0.4s ease 0s 1 n=
+ormal both running fadeInUp; }
+
+.panel-header { padding: 1.75rem 2rem 1.25rem; border-bottom: 1px solid var=
+(--border); }
+
+.panel-header h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.3=
+rem; }
+
+.panel-header p { color: var(--text-muted); font-size: 0.88rem; }
+
+.panel-body { padding: 2rem; }
+
+.result-box { margin-top: 1.25rem; padding: 1.25rem 1.5rem; border-radius: =
+var(--radius-sm); font-size: 1rem; font-weight: 600; animation: 0.3s ease 0=
+s 1 normal none running fadeInUp; }
+
+.result-safe { background: rgba(34, 134, 58, 0.1); border: 1px solid rgba(3=
+4, 134, 58, 0.35); color: rgb(74, 222, 128); }
+
+.result-danger { background: rgba(229, 62, 62, 0.1); border: 1px solid rgba=
+(229, 62, 62, 0.35); color: rgb(248, 113, 113); }
+
+.result-box .result-title { font-size: 1.1rem; margin-bottom: 0.4rem; }
+
+.result-box .result-detail { font-size: 0.85rem; font-weight: 400; opacity:=
+ 0.85; }
+
+.tips-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax=
+(240px, 1fr)); gap: 1.25rem; }
+
+.tip-card { background: var(--bg); border: 1px solid var(--border); border-=
+radius: var(--radius-sm); padding: 1.5rem; transition: border-color 0.2s, t=
+ransform 0.2s; }
+
+.tip-card:hover { border-color: rgba(26, 107, 255, 0.35); transform: transl=
+ateY(-2px); }
+
+.tip-icon { font-size: 2rem; margin-bottom: 0.75rem; }
+
+.tip-card h4 { font-size: 0.95rem; margin-bottom: 0.5rem; }
+
+.tip-card p { font-size: 0.83rem; color: var(--text-muted); }
+
+.alerts-list { display: flex; flex-direction: column; gap: 0.75rem; }
+
+.alert-item { display: flex; align-items: flex-start; gap: 1rem; padding: 1=
+rem 1.25rem; background: var(--bg); border: 1px solid var(--border); border=
+-radius: var(--radius-sm); animation: 0.3s ease 0s 1 normal both running sl=
+ideIn; }
+
+.alert-item.alert-warn { border-left: 3px solid var(--warning); }
+
+.alert-item.alert-ok { border-left: 3px solid rgb(34, 134, 58); }
+
+.alert-item.alert-err { border-left: 3px solid var(--danger); }
+
+.alert-icon { font-size: 1.4rem; flex-shrink: 0; margin-top: 0.1rem; }
+
+.alert-info { flex: 1 1 0%; }
+
+.alert-msg { font-size: 0.9rem; font-weight: 500; margin-bottom: 0.2rem; }
+
+.alert-time { font-size: 0.75rem; color: var(--text-muted); }
+
+.loading-overlay { position: fixed; inset: 0px; background: rgba(11, 15, 26=
+, 0.85); backdrop-filter: blur(8px); z-index: 999; align-items: center; jus=
+tify-content: center; display: flex !important; }
+
+.loading-overlay.hidden { display: none !important; }
+
+.loader-card { background: var(--bg-card); border: 1px solid var(--border);=
+ border-radius: 20px; padding: 2.5rem 3rem; text-align: center; box-shadow:=
+ var(--shadow); }
+
+.spinner { width: 48px; height: 48px; border-width: 4px; border-style: soli=
+d; border-right-color: rgba(26, 107, 255, 0.2); border-bottom-color: rgba(2=
+6, 107, 255, 0.2); border-left-color: rgba(26, 107, 255, 0.2); border-image=
+: initial; border-top-color: var(--primary); border-radius: 50%; animation:=
+ 0.8s linear 0s infinite normal none running spin; margin: 0px auto 1rem; }
+
+.loader-card p { color: var(--text-muted); font-size: 0.9rem; }
+
+@keyframes fadeInUp {=20
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+
+@keyframes fadeIn {=20
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes rotate {=20
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes pulse {=20
+  0%, 100% { transform: scale(1); filter: drop-shadow(rgba(26, 107, 255, 0.=
+5) 0px 0px 30px); }
+  50% { transform: scale(1.05); filter: drop-shadow(rgba(26, 107, 255, 0.8)=
+ 0px 0px 50px); }
+}
+
+@keyframes floatDot {=20
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes spin {=20
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes slideIn {=20
+  0% { opacity: 0; transform: translateX(-10px); }
+  100% { opacity: 1; transform: translateX(0px); }
+}
+
+@media (max-width: 900px) {
+  .hero-content { grid-template-columns: 1fr; text-align: center; }
+  .hero-visual { display: none; }
+  .hero-buttons { justify-content: center; }
+  .hero-stats { justify-content: center; }
+  .hero-badge { margin: 0px auto 1.5rem; }
+  .hero-sub { margin: 0px auto 2rem; }
+  .steps-timeline { flex-direction: column; align-items: stretch; }
+  .step-line { width: 2px; height: 30px; background: linear-gradient(180deg=
+, var(--primary), transparent); margin: 0px auto; }
+  .welcome-bar { flex-direction: column; gap: 1rem; text-align: center; }
+}
+
+@media (max-width: 600px) {
+  .navbar { padding: 0px 1rem; }
+  .nav-links { display: none; }
+  .hamburger { display: block; }
+  .hero { padding: 100px 1rem 60px; }
+  .section { padding: 60px 1rem; }
+  .dash-container { padding: 1.5rem 1rem; }
+  .panel-body { padding: 1.25rem; }
+  .quick-cards { grid-template-columns: 1fr 1fr; }
+  .otp-digit { width: 50px !important; height: 50px; }
+  .auth-card { padding: 1.75rem; }
+}
+
+@media (max-width: 400px) {
+  .quick-cards { grid-template-columns: 1fr; }
+}
+
+.qc-teal::before { background: rgb(8, 145, 178); }
+
+.acc-form-row { display: flex; align-items: flex-end; gap: 1rem; flex-wrap:=
+ wrap; margin-bottom: 2rem; }
+
+.acc-submit-btn { flex-shrink: 0; white-space: nowrap; height: 48px; paddin=
+g: 0px 1.5rem; margin-top: 0px !important; }
+
+.txn-header-bar { display: flex; align-items: center; justify-content: spac=
+e-between; flex-wrap: wrap; gap: 1rem; background: rgba(26, 107, 255, 0.07)=
+; border: 1px solid rgba(26, 107, 255, 0.2); border-radius: var(--radius-sm=
+); padding: 1rem 1.25rem; margin-bottom: 1.25rem; }
+
+.txn-acc-info { display: flex; align-items: center; gap: 0.6rem; }
+
+.txn-acc-label { font-size: 0.75rem; color: var(--text-muted); text-transfo=
+rm: uppercase; letter-spacing: 1px; font-weight: 600; }
+
+.txn-acc-num { font-family: var(--font-head); font-size: 1rem; font-weight:=
+ 700; letter-spacing: 2px; color: rgb(126, 179, 255); }
+
+.txn-summary { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+
+.txn-stat { display: flex; flex-direction: column; align-items: center; }
+
+.txn-stat-val { font-family: var(--font-head); font-size: 1.1rem; font-weig=
+ht: 800; }
+
+.txn-stat-val.credit { color: rgb(74, 222, 128); }
+
+.txn-stat-val.debit { color: rgb(248, 113, 113); }
+
+.txn-stat-val.warn { color: rgb(251, 191, 36); }
+
+.txn-stat-label { font-size: 0.7rem; color: var(--text-muted); }
+
+.txn-table-wrapper { overflow-x: auto; border-radius: var(--radius-sm); bor=
+der: 1px solid var(--border); margin-bottom: 1rem; }
+
+.txn-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; mi=
+n-width: 620px; }
+
+.txn-table thead tr { background: rgba(255, 255, 255, 0.04); border-bottom:=
+ 1px solid var(--border); }
+
+.txn-table th { padding: 0.85rem 1rem; text-align: left; font-family: var(-=
+-font-head); font-size: 0.78rem; font-weight: 700; color: var(--text-muted)=
+; text-transform: uppercase; letter-spacing: 0.8px; white-space: nowrap; }
+
+.txn-table td { padding: 0.9rem 1rem; border-bottom: 1px solid var(--border=
+); vertical-align: middle; }
+
+.txn-table tbody tr:last-child td { border-bottom: none; }
+
+.txn-table tbody tr { transition: background 0.15s; }
+
+.txn-table tbody tr:hover { background: rgba(255, 255, 255, 0.03); }
+
+.txn-table tbody tr.row-suspicious { border-left: 3px solid var(--danger); =
+background: rgba(220, 38, 38, 0.07) !important; }
+
+.txn-table tbody tr.row-suspicious:hover { background: rgba(220, 38, 38, 0.=
+12) !important; }
+
+.badge { display: inline-flex; align-items: center; gap: 0.25rem; padding: =
+0.25rem 0.7rem; border-radius: 50px; font-size: 0.75rem; font-weight: 700; =
+font-family: var(--font-head); white-space: nowrap; }
+
+.badge-credit { background: rgba(34, 134, 58, 0.15); color: rgb(74, 222, 12=
+8); border: 1px solid rgba(34, 197, 94, 0.3); }
+
+.badge-debit { background: rgba(239, 68, 68, 0.12); color: rgb(248, 113, 11=
+3); border: 1px solid rgba(239, 68, 68, 0.3); }
+
+.badge-safe { background: rgba(34, 134, 58, 0.15); color: rgb(74, 222, 128)=
+; border: 1px solid rgba(34, 197, 94, 0.3); }
+
+.badge-susp { background: rgba(220, 38, 38, 0.15); color: rgb(248, 113, 113=
+); border: 1px solid rgba(220, 38, 38, 0.35); animation: 2s ease-in-out 0s =
+infinite normal none running pulseBadge; }
+
+@keyframes pulseBadge {=20
+  0%, 100% { box-shadow: none; }
+  50% { box-shadow: rgba(220, 38, 38, 0.5) 0px 0px 8px; }
+}
+
+.txn-legend { display: flex; gap: 1.5rem; flex-wrap: wrap; padding-top: 0.2=
+5rem; }
+
+.legend-item { display: flex; align-items: center; gap: 0.5rem; font-size: =
+0.8rem; color: var(--text-muted); }
+
+.recv-suspicious { color: rgb(248, 113, 113); font-weight: 600; }
+
+.amount-cell { font-family: var(--font-head); font-weight: 700; }
+
+.amount-credit { color: rgb(74, 222, 128); }
+
+.amount-debit { color: rgb(248, 113, 113); }
+
+.date-cell { color: var(--text-muted); white-space: nowrap; font-size: 0.83=
+rem; }
+
+.shimmer-row td { background: linear-gradient(90deg, rgba(255, 255, 255, 0.=
+04) 25%, rgba(255, 255, 255, 0.08) 50%, rgba(255, 255, 255, 0.04) 75%) 0% 0=
+% / 200% 100%; animation: 1.2s ease 0s infinite normal none running shimmer=
+; height: 48px; border-radius: 4px; }
+
+@keyframes shimmer {=20
+  0% { background-position: 200% 0px; }
+  100% { background-position: -200% 0px; }
+}
+
+.lang-toggle { display: inline-flex; align-items: center; gap: 0.4rem; padd=
+ing: 0.38rem 0.9rem; background: rgba(255, 255, 255, 0.06); border: 1px sol=
+id rgba(255, 255, 255, 0.15); border-radius: 50px; color: var(--text); font=
+-family: "Noto Sans Devanagari", "DM Sans", sans-serif; font-size: 0.82rem;=
+ font-weight: 600; cursor: pointer; transition: 0.2s; white-space: nowrap; =
+flex-shrink: 0; }
+
+.lang-toggle:hover { background: rgba(26, 107, 255, 0.2); border-color: rgb=
+a(26, 107, 255, 0.5); color: rgb(126, 179, 255); }
+
+.lang-toggle.active { background: rgba(26, 107, 255, 0.18); border-color: v=
+ar(--primary); color: rgb(126, 179, 255); }
+
+.lang-icon { font-size: 1rem; }
+
+.lang-toggle-sm { display: none; }
+
+.nav-right-mobile { display: none; align-items: center; gap: 0.5rem; }
+
+body.lang-hi, body.lang-hi h1, body.lang-hi h2, body.lang-hi h3, body.lang-=
+hi h4, body.lang-hi p, body.lang-hi label, body.lang-hi button, body.lang-h=
+i span, body.lang-hi a, body.lang-hi div, body.lang-hi td, body.lang-hi th =
+{ font-family: "Noto Sans Devanagari", "DM Sans", sans-serif !important; }
+
+[data-key] { transition: opacity 0.15s; }
+
+[data-key].lang-switching { opacity: 0; }
+
+@media (max-width: 600px) {
+  .lang-toggle-sm { display: inline-flex; }
+  .nav-right-mobile { display: flex; }
+}
+------MultipartBoundary--RrbKa8x2pMBV2S4IzAPx50awzxpzxbb9ro1AMRRsYD----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-54320754-6682-40fd-808f-79ca1e37cd93@mhtml.blink
+
+@charset "utf-8";
+
+.navbar.scrolled { background: rgba(11, 15, 26, 0.97); box-shadow: rgba(0, =
+0, 0, 0.4) 0px 2px 20px; }
+------MultipartBoundary--RrbKa8x2pMBV2S4IzAPx50awzxpzxbb9ro1AMRRsYD------
